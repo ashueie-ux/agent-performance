@@ -1,0 +1,18 @@
+[
+ {
+  "id": "P1",
+  "date": "2026-12-28",
+  "status": "waiting",
+  "system": [
+   "chartwallah",
+   "sudhir"
+  ],
+  "kind": "maintenance",
+  "title": "Wait for enough evidence before testing new rules",
+  "problem": "The monthly reviews of Chartwallah and Sudhir X may start a portfolio with changed rules at any time, even after a handful of trades. Dark Horse and Ritu Tank must first reach 63 sessions and 30 closed trades.",
+  "evidence": "Step 3 of agents/improver.md in both repositories has no minimum. The other two check improvement_unlocked first.",
+  "change": "Add the same minimum to both review instructions: 63 sessions and 30 closed trades before any new rule is tried. Trading rules, orders and records stay as they are.",
+  "disproof": "If either agent needs well over a year to close 30 trades, the minimum is too strict for it and should be lowered.",
+  "rollback": "Restore the old text of the two instruction files."
+ }
+]

@@ -1,0 +1,22 @@
+{
+ "note": "The four systems this repository reads. It never writes to them. Backtest figures are copied from each system's own published files and cover different years, costs and methods.",
+ "common_cost": 0.003,
+ "gate": {"sessions": 63, "closed_trades": 30},
+ "min_closed_for_strategy": 10,
+ "limits": {"stock": 0.15, "sector": 0.30, "sector_min_stocks": 6, "fall": 0.10, "shared_systems": 2},
+ "rank_by": "gain_per_fall",
+ "systems": [
+  {"id": "chartwallah", "name": "Chartwallah", "repo": "ashueie-ux/d5-paper-trader", "adapter": "d5", "cost": 0.003, "start": "2026-12-28",
+   "style": "Buys the first dip after a breakout", "runs_after": "19:08",
+   "backtest": {"years": "2021 to 2026", "yearly": 0.2777, "fall": 0.1365, "file": "research/replay.json", "caveat": "Rules were chosen knowing these years"}},
+  {"id": "darkhorse", "name": "Dark Horse", "repo": "ashueie-ux/dark-horse-paper-trader", "adapter": "darkhorse", "cost": 0.004, "start": "2026-12-28",
+   "style": "36 momentum rules side by side", "runs_after": "19:23",
+   "backtest": {"years": "2015 to 2026", "yearly": 0.3161, "fall": 0.1174, "file": "research/backtest.json", "caveat": "Only 3.4% in 2025. No untouched test period"}},
+  {"id": "sudhir", "name": "Sudhir X", "repo": "ashueie-ux/sudhir-paper-trader", "adapter": "sudhir", "cost": 0.002, "start": "2026-12-24",
+   "style": "Strong stocks in strong sectors", "runs_after": "18:20",
+   "backtest": {"years": "2020 to 2026", "yearly": 0.207, "fall": 0.203, "file": "research/walk-forward.md", "caveat": "Settings were first chosen on 2017 to 2026 data"}},
+  {"id": "ritu", "name": "Ritu Tank", "repo": "ashueie-ux/ritu-paper-trader", "adapter": "ritu", "cost": 0.002, "start": "2026-12-24",
+   "style": "Weekly breakouts, bought on a quiet retest", "runs_after": "18:48",
+   "backtest": {"years": "2017 to 2026", "yearly": 0.125, "fall": 0.376, "file": "research/backtest-audit.md", "caveat": "Trailed the Nifty 500 over ten years"}}
+ ]
+}

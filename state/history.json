@@ -1,0 +1,67 @@
+{
+ "chartwallah:running:current": {
+  "first": "2026-12-28",
+  "last": "2026-12-28",
+  "days": 1
+ },
+ "chartwallah:data:ledger": {
+  "first": "2026-12-28",
+  "last": "2026-12-28",
+  "days": 1
+ },
+ "chartwallah:trading:gate": {
+  "first": "2026-12-28",
+  "last": "2026-12-28",
+  "days": 1
+ },
+ "darkhorse:running:current": {
+  "first": "2026-12-28",
+  "last": "2026-12-28",
+  "days": 1
+ },
+ "darkhorse:data:ledger": {
+  "first": "2026-12-28",
+  "last": "2026-12-28",
+  "days": 1
+ },
+ "sudhir:running:current": {
+  "first": "2026-12-28",
+  "last": "2026-12-28",
+  "days": 1
+ },
+ "sudhir:running:job-morning": {
+  "first": "2026-12-28",
+  "last": "2026-12-28",
+  "days": 1
+ },
+ "sudhir:data:ledger": {
+  "first": "2026-12-28",
+  "last": "2026-12-28",
+  "days": 1
+ },
+ "sudhir:risk:sector": {
+  "first": "2026-12-28",
+  "last": "2026-12-28",
+  "days": 1
+ },
+ "ritu:running:current": {
+  "first": "2026-12-28",
+  "last": "2026-12-28",
+  "days": 1
+ },
+ "ritu:running:job-morning": {
+  "first": "2026-12-28",
+  "last": "2026-12-28",
+  "days": 1
+ },
+ "ritu:data:ledger": {
+  "first": "2026-12-28",
+  "last": "2026-12-28",
+  "days": 1
+ },
+ "ritu:trading:twins": {
+  "first": "2026-12-28",
+  "last": "2026-12-28",
+  "days": 1
+ }
+}

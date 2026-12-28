@@ -1,0 +1,967 @@
+{
+ "as_of": "2026-12-28",
+ "window": "2026-12-28",
+ "gate": {
+  "sessions": 63,
+  "closed_trades": 30
+ },
+ "common_cost": 0.003,
+ "rank": [],
+ "index": [
+  [
+   "2026-12-24",
+   0.0
+  ],
+  [
+   "2026-12-28",
+   0.003095
+  ]
+ ],
+ "systems": [
+  {
+   "id": "chartwallah",
+   "name": "Chartwallah",
+   "style": "Buys the first dip after a breakout",
+   "repo": "ashueie-ux/d5-paper-trader",
+   "commit": "a1c54be",
+   "backtest": {
+    "years": "2021 to 2026",
+    "yearly": 0.2777,
+    "fall": 0.1365,
+    "file": "research/replay.json",
+    "caveat": "Rules were chosen knowing these years"
+   },
+   "books": [
+    {
+     "id": "D5",
+     "label": "D5",
+     "why": "The owner's rules, unchanged",
+     "default": true,
+     "retired": false,
+     "start": "2026-12-28",
+     "last_date": "2026-12-28",
+     "equity": 1000000.0,
+     "capital": 1000000,
+     "ret": 0.0,
+     "ret_equal": 0.0,
+     "cost_rate": 0.003,
+     "costs": 0,
+     "index_ret": 0.0,
+     "fall": 0.0,
+     "invested": 0.0,
+     "sessions": 0,
+     "closed": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "avg_pnl": null,
+     "realised": 0,
+     "unrealised": 0,
+     "window": {
+      "ret": 0.0,
+      "fall": 0.0,
+      "sessions": 0,
+      "score": null
+     },
+     "stage": "early",
+     "curve": [
+      [
+       "2026-12-28",
+       0.0
+      ]
+     ],
+     "held": []
+    }
+   ],
+   "buys": 0,
+   "buy_day": "2026-12-29"
+  },
+  {
+   "id": "darkhorse",
+   "name": "Dark Horse",
+   "style": "36 momentum rules side by side",
+   "repo": "ashueie-ux/dark-horse-paper-trader",
+   "commit": "67fafe2",
+   "backtest": {
+    "years": "2015 to 2026",
+    "yearly": 0.3161,
+    "fall": 0.1174,
+    "file": "research/backtest.json",
+    "caveat": "Only 3.4% in 2025. No untouched test period"
+   },
+   "books": [
+    {
+     "id": "T",
+     "label": "Tested",
+     "why": "Exactly what the backtest's 83 windows used: orders fill two openings after the signal, at 0.40% a side",
+     "default": true,
+     "retired": false,
+     "start": "2026-12-28",
+     "last_date": "2026-12-28",
+     "equity": 1000000,
+     "capital": 1000000,
+     "ret": 0.0,
+     "ret_equal": 0.0,
+     "cost_rate": 0.004,
+     "costs": 0,
+     "index_ret": 0.0,
+     "fall": 0.0,
+     "invested": 0.0,
+     "sessions": 0,
+     "closed": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "avg_pnl": null,
+     "realised": 0,
+     "unrealised": 0,
+     "window": {
+      "ret": 0.0,
+      "fall": 0.0,
+      "sessions": 0,
+      "score": null
+     },
+     "stage": "early",
+     "curve": [
+      [
+       "2026-12-28",
+       0.0
+      ]
+     ],
+     "held": []
+    },
+    {
+     "id": "N",
+     "label": "Next open",
+     "why": "The same rules filled at the next opening, at 0.20% a side",
+     "default": false,
+     "retired": false,
+     "start": "2026-12-28",
+     "last_date": "2026-12-28",
+     "equity": 1000000,
+     "capital": 1000000,
+     "ret": 0.0,
+     "ret_equal": 0.0,
+     "cost_rate": 0.002,
+     "costs": 0,
+     "index_ret": 0.0,
+     "fall": 0.0,
+     "invested": 0.0,
+     "sessions": 0,
+     "closed": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "avg_pnl": null,
+     "realised": 0,
+     "unrealised": 0,
+     "window": {
+      "ret": 0.0,
+      "fall": 0.0,
+      "sessions": 0,
+      "score": null
+     },
+     "stage": "early",
+     "curve": [
+      [
+       "2026-12-28",
+       0.0
+      ]
+     ],
+     "held": []
+    }
+   ],
+   "buys": 6,
+   "buy_day": "2026-12-29"
+  },
+  {
+   "id": "sudhir",
+   "name": "Sudhir X",
+   "style": "Strong stocks in strong sectors",
+   "repo": "ashueie-ux/sudhir-paper-trader",
+   "commit": "f799056",
+   "backtest": {
+    "years": "2020 to 2026",
+    "yearly": 0.207,
+    "fall": 0.203,
+    "file": "research/walk-forward.md",
+    "caveat": "Settings were first chosen on 2017 to 2026 data"
+   },
+   "books": [
+    {
+     "id": "S0616-L1",
+     "label": "S0616",
+     "why": "Smallest falls in all five backtest windows",
+     "default": true,
+     "retired": false,
+     "start": "2026-12-24",
+     "last_date": "2026-12-28",
+     "equity": 1001165.54,
+     "capital": 1000000,
+     "ret": 0.0011655440000000183,
+     "ret_equal": 0.0010848560000000784,
+     "cost_rate": 0.002,
+     "costs": 161.38,
+     "index_ret": 0.003095412661822561,
+     "fall": 0.0,
+     "invested": 0.08191943928905332,
+     "sessions": 1,
+     "closed": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "avg_pnl": null,
+     "realised": 0,
+     "unrealised": 1326.920000000002,
+     "window": {
+      "ret": 0.0,
+      "fall": 0.0,
+      "sessions": 0,
+      "score": null
+     },
+     "stage": "early",
+     "curve": [
+      [
+       "2026-12-24",
+       0.0
+      ],
+      [
+       "2026-12-28",
+       0.001166
+      ]
+     ],
+     "held": [
+      {
+       "symbol": "UNOMINDA",
+       "qty": 17,
+       "cost": 22695.0,
+       "value": 23630.0,
+       "since": "2026-12-28",
+       "sector": "Automobile and Auto Components",
+       "last": 1390.0,
+       "selling": false
+      },
+      {
+       "symbol": "SANSERA",
+       "qty": 4,
+       "cost": 21600.0,
+       "value": 21399.2,
+       "since": "2026-12-28",
+       "sector": "Automobile and Auto Components",
+       "last": 5349.8,
+       "selling": false
+      },
+      {
+       "symbol": "LUMAXTECH",
+       "qty": 7,
+       "cost": 18165.0,
+       "value": 19033.0,
+       "since": "2026-12-28",
+       "sector": "Automobile and Auto Components",
+       "last": 2719.0,
+       "selling": false
+      },
+      {
+       "symbol": "BELRISE",
+       "qty": 62,
+       "cost": 18228.0,
+       "value": 17952.72,
+       "since": "2026-12-28",
+       "sector": "Automobile and Auto Components",
+       "last": 289.56,
+       "selling": false
+      }
+     ]
+    },
+    {
+     "id": "S0818-L1",
+     "label": "S0818 (comparison)",
+     "why": "Higher backtest return, larger falls",
+     "default": false,
+     "retired": false,
+     "start": "2026-12-24",
+     "last_date": "2026-12-28",
+     "equity": 1001344.88,
+     "capital": 1000000,
+     "ret": 0.0013448780000000493,
+     "ret_equal": 0.0012511969999999817,
+     "cost_rate": 0.002,
+     "costs": 187.36,
+     "index_ret": 0.003095412661822561,
+     "fall": 0.0,
+     "invested": 0.09508536178880822,
+     "sessions": 1,
+     "closed": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "avg_pnl": null,
+     "realised": 0,
+     "unrealised": 1532.2400000000016,
+     "window": {
+      "ret": 0.0,
+      "fall": 0.0,
+      "sessions": 0,
+      "score": null
+     },
+     "stage": "early",
+     "curve": [
+      [
+       "2026-12-24",
+       0.0
+      ],
+      [
+       "2026-12-28",
+       0.001345
+      ]
+     ],
+     "held": [
+      {
+       "symbol": "UNOMINDA",
+       "qty": 18,
+       "cost": 24030.0,
+       "value": 25020.0,
+       "since": "2026-12-28",
+       "sector": "Automobile and Auto Components",
+       "last": 1390.0,
+       "selling": false
+      },
+      {
+       "symbol": "LUMAXTECH",
+       "qty": 9,
+       "cost": 23355.0,
+       "value": 24471.0,
+       "since": "2026-12-28",
+       "sector": "Automobile and Auto Components",
+       "last": 2719.0,
+       "selling": false
+      },
+      {
+       "symbol": "BELRISE",
+       "qty": 84,
+       "cost": 24696.0,
+       "value": 24323.04,
+       "since": "2026-12-28",
+       "sector": "Automobile and Auto Components",
+       "last": 289.56,
+       "selling": false
+      },
+      {
+       "symbol": "SANSERA",
+       "qty": 4,
+       "cost": 21600.0,
+       "value": 21399.2,
+       "since": "2026-12-28",
+       "sector": "Automobile and Auto Components",
+       "last": 5349.8,
+       "selling": false
+      }
+     ]
+    },
+    {
+     "id": "S0000-L1",
+     "label": "S0000 (baseline)",
+     "why": "Do the stops and loss limits help? The same signals without them",
+     "default": false,
+     "retired": false,
+     "start": "2026-12-24",
+     "last_date": "2026-12-28",
+     "equity": 1001344.88,
+     "capital": 1000000,
+     "ret": 0.0013448780000000493,
+     "ret_equal": 0.0012511969999999817,
+     "cost_rate": 0.002,
+     "costs": 187.36,
+     "index_ret": 0.003095412661822561,
+     "fall": 0.0,
+     "invested": 0.09508536178880822,
+     "sessions": 1,
+     "closed": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "avg_pnl": null,
+     "realised": 0,
+     "unrealised": 1532.2400000000016,
+     "window": {
+      "ret": 0.0,
+      "fall": 0.0,
+      "sessions": 0,
+      "score": null
+     },
+     "stage": "early",
+     "curve": [
+      [
+       "2026-12-24",
+       0.0
+      ],
+      [
+       "2026-12-28",
+       0.001345
+      ]
+     ],
+     "held": [
+      {
+       "symbol": "UNOMINDA",
+       "qty": 18,
+       "cost": 24030.0,
+       "value": 25020.0,
+       "since": "2026-12-28",
+       "sector": "Automobile and Auto Components",
+       "last": 1390.0,
+       "selling": false
+      },
+      {
+       "symbol": "LUMAXTECH",
+       "qty": 9,
+       "cost": 23355.0,
+       "value": 24471.0,
+       "since": "2026-12-28",
+       "sector": "Automobile and Auto Components",
+       "last": 2719.0,
+       "selling": false
+      },
+      {
+       "symbol": "BELRISE",
+       "qty": 84,
+       "cost": 24696.0,
+       "value": 24323.04,
+       "since": "2026-12-28",
+       "sector": "Automobile and Auto Components",
+       "last": 289.56,
+       "selling": false
+      },
+      {
+       "symbol": "SANSERA",
+       "qty": 4,
+       "cost": 21600.0,
+       "value": 21399.2,
+       "since": "2026-12-28",
+       "sector": "Automobile and Auto Components",
+       "last": 5349.8,
+       "selling": false
+      }
+     ]
+    },
+    {
+     "id": "S0616-V1",
+     "label": "S0616 + company checks",
+     "why": "Does rejecting weak companies reduce losses?",
+     "default": false,
+     "retired": false,
+     "start": "2026-12-24",
+     "last_date": "2026-12-28",
+     "equity": 1001477.28,
+     "capital": 1000000,
+     "ret": 0.0014772800000000252,
+     "ret_equal": 0.0014148200000001498,
+     "cost_rate": 0.002,
+     "costs": 124.92,
+     "index_ret": 0.003095412661822561,
+     "fall": 0.0,
+     "invested": 0.06396770179349442,
+     "sessions": 1,
+     "closed": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "avg_pnl": null,
+     "realised": 0,
+     "unrealised": 1602.2000000000007,
+     "window": {
+      "ret": 0.0,
+      "fall": 0.0,
+      "sessions": 0,
+      "score": null
+     },
+     "stage": "early",
+     "curve": [
+      [
+       "2026-12-24",
+       0.0
+      ],
+      [
+       "2026-12-28",
+       0.001477
+      ]
+     ],
+     "held": [
+      {
+       "symbol": "UNOMINDA",
+       "qty": 17,
+       "cost": 22695.0,
+       "value": 23630.0,
+       "since": "2026-12-28",
+       "sector": "Automobile and Auto Components",
+       "last": 1390.0,
+       "selling": false
+      },
+      {
+       "symbol": "SANSERA",
+       "qty": 4,
+       "cost": 21600.0,
+       "value": 21399.2,
+       "since": "2026-12-28",
+       "sector": "Automobile and Auto Components",
+       "last": 5349.8,
+       "selling": false
+      },
+      {
+       "symbol": "LUMAXTECH",
+       "qty": 7,
+       "cost": 18165.0,
+       "value": 19033.0,
+       "since": "2026-12-28",
+       "sector": "Automobile and Auto Components",
+       "last": 2719.0,
+       "selling": false
+      }
+     ]
+    }
+   ],
+   "buys": 0,
+   "buy_day": "2026-12-29"
+  },
+  {
+   "id": "ritu",
+   "name": "Ritu Tank",
+   "style": "Weekly breakouts, bought on a quiet retest",
+   "repo": "ashueie-ux/ritu-paper-trader",
+   "commit": "f086bf9",
+   "backtest": {
+    "years": "2017 to 2026",
+    "yearly": 0.125,
+    "fall": 0.376,
+    "file": "research/backtest-audit.md",
+    "caveat": "Trailed the Nifty 500 over ten years"
+   },
+   "books": [
+    {
+     "id": "A",
+     "label": "A: weekly retest",
+     "why": "The original rules without a volume filter",
+     "default": false,
+     "retired": false,
+     "start": "2026-12-24",
+     "last_date": "2026-12-28",
+     "equity": 1000414.04,
+     "capital": 1000000,
+     "ret": 0.0004140400000001154,
+     "ret_equal": 0.0003900599999999699,
+     "cost_rate": 0.002,
+     "costs": 47.96,
+     "index_ret": 0.003095412661822561,
+     "fall": 0.0,
+     "invested": 0.024431884222656408,
+     "sessions": 1,
+     "closed": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "avg_pnl": null,
+     "realised": 0,
+     "unrealised": 462.0,
+     "window": {
+      "ret": 0.0,
+      "fall": 0.0,
+      "sessions": 0,
+      "score": null
+     },
+     "stage": "early",
+     "curve": [
+      [
+       "2026-12-24",
+       0.0
+      ],
+      [
+       "2026-12-28",
+       0.000414
+      ]
+     ],
+     "held": [
+      {
+       "symbol": "COFORGE",
+       "qty": 11,
+       "cost": 23980.0,
+       "value": 24442.0,
+       "since": "2026-12-28",
+       "sector": null,
+       "last": 2222.0,
+       "selling": false
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "label": "B: quiet retest",
+     "why": "Best mix of return and fall in the backtest",
+     "default": true,
+     "retired": false,
+     "start": "2026-12-24",
+     "last_date": "2026-12-28",
+     "equity": 1000414.04,
+     "capital": 1000000,
+     "ret": 0.0004140400000001154,
+     "ret_equal": 0.0003900599999999699,
+     "cost_rate": 0.002,
+     "costs": 47.96,
+     "index_ret": 0.003095412661822561,
+     "fall": 0.0,
+     "invested": 0.024431884222656408,
+     "sessions": 1,
+     "closed": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "avg_pnl": null,
+     "realised": 0,
+     "unrealised": 462.0,
+     "window": {
+      "ret": 0.0,
+      "fall": 0.0,
+      "sessions": 0,
+      "score": null
+     },
+     "stage": "early",
+     "curve": [
+      [
+       "2026-12-24",
+       0.0
+      ],
+      [
+       "2026-12-28",
+       0.000414
+      ]
+     ],
+     "held": [
+      {
+       "symbol": "COFORGE",
+       "qty": 11,
+       "cost": 23980.0,
+       "value": 24442.0,
+       "since": "2026-12-28",
+       "sector": null,
+       "last": 2222.0,
+       "selling": false
+      }
+     ]
+    },
+    {
+     "id": "C",
+     "label": "C: B above 200-day average",
+     "why": "Does the owner's 200-day rule help?",
+     "default": false,
+     "retired": false,
+     "start": "2026-12-24",
+     "last_date": "2026-12-28",
+     "equity": 1000414.04,
+     "capital": 1000000,
+     "ret": 0.0004140400000001154,
+     "ret_equal": 0.0003900599999999699,
+     "cost_rate": 0.002,
+     "costs": 47.96,
+     "index_ret": 0.003095412661822561,
+     "fall": 0.0,
+     "invested": 0.024431884222656408,
+     "sessions": 1,
+     "closed": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "avg_pnl": null,
+     "realised": 0,
+     "unrealised": 462.0,
+     "window": {
+      "ret": 0.0,
+      "fall": 0.0,
+      "sessions": 0,
+      "score": null
+     },
+     "stage": "early",
+     "curve": [
+      [
+       "2026-12-24",
+       0.0
+      ],
+      [
+       "2026-12-28",
+       0.000414
+      ]
+     ],
+     "held": [
+      {
+       "symbol": "COFORGE",
+       "qty": 11,
+       "cost": 23980.0,
+       "value": 24442.0,
+       "since": "2026-12-28",
+       "sector": null,
+       "last": 2222.0,
+       "selling": false
+      }
+     ]
+    }
+   ],
+   "buys": 2,
+   "buy_day": "2026-12-29"
+  }
+ ],
+ "findings": [
+  {
+   "id": "chartwallah:running:current",
+   "system": "chartwallah",
+   "side": "good",
+   "area": "running",
+   "title": "Up to date to 28 Dec 2026",
+   "evidence": "Every portfolio booked the latest session.",
+   "source": "https://github.com/ashueie-ux/d5-paper-trader/tree/main/state",
+   "first": "2026-12-28",
+   "days": 1
+  },
+  {
+   "id": "chartwallah:data:ledger",
+   "system": "chartwallah",
+   "side": "good",
+   "area": "data",
+   "title": "The books add up",
+   "evidence": "Cash plus holdings, worked out again here, matches every portfolio's reported value.",
+   "source": "https://github.com/ashueie-ux/d5-paper-trader/tree/main/state",
+   "first": "2026-12-28",
+   "days": 1
+  },
+  {
+   "id": "chartwallah:trading:gate",
+   "system": "chartwallah",
+   "side": "watch",
+   "area": "trading",
+   "title": "Passed on 3 signals in a weak market",
+   "evidence": "Only 41% of its stocks are in an uptrend and its rule needs more than half. It keeps to its rules, but earns nothing while it waits.",
+   "source": "https://github.com/ashueie-ux/d5-paper-trader/tree/main/state/decisions.csv",
+   "first": "2026-12-28",
+   "days": 1
+  },
+  {
+   "id": "darkhorse:running:current",
+   "system": "darkhorse",
+   "side": "good",
+   "area": "running",
+   "title": "Up to date to 28 Dec 2026",
+   "evidence": "Every portfolio booked the latest session.",
+   "source": "https://github.com/ashueie-ux/dark-horse-paper-trader/tree/main/state",
+   "first": "2026-12-28",
+   "days": 1
+  },
+  {
+   "id": "darkhorse:data:ledger",
+   "system": "darkhorse",
+   "side": "good",
+   "area": "data",
+   "title": "The books add up",
+   "evidence": "Cash plus holdings, worked out again here, matches every portfolio's reported value.",
+   "source": "https://github.com/ashueie-ux/dark-horse-paper-trader/tree/main/state",
+   "first": "2026-12-28",
+   "days": 1
+  },
+  {
+   "id": "sudhir:running:current",
+   "system": "sudhir",
+   "side": "good",
+   "area": "running",
+   "title": "Up to date to 28 Dec 2026",
+   "evidence": "Every portfolio booked the latest session.",
+   "source": "https://github.com/ashueie-ux/sudhir-paper-trader/tree/main/state",
+   "first": "2026-12-28",
+   "days": 1
+  },
+  {
+   "id": "sudhir:running:job-morning",
+   "system": "sudhir",
+   "side": "bad",
+   "area": "running",
+   "title": "The morning run failed",
+   "evidence": "Its own status page recorded the failure on 28 Dec 2026.",
+   "source": "https://github.com/ashueie-ux/sudhir-paper-trader/tree/main/docs/agents.json",
+   "first": "2026-12-28",
+   "days": 1
+  },
+  {
+   "id": "sudhir:data:ledger",
+   "system": "sudhir",
+   "side": "good",
+   "area": "data",
+   "title": "The books add up",
+   "evidence": "Cash plus holdings, worked out again here, matches every portfolio's reported value.",
+   "source": "https://github.com/ashueie-ux/sudhir-paper-trader/tree/main/state",
+   "first": "2026-12-28",
+   "days": 1
+  },
+  {
+   "id": "sudhir:risk:sector",
+   "system": "sudhir",
+   "side": "watch",
+   "area": "risk",
+   "title": "All 4 stocks are in one sector",
+   "evidence": "Automobile and Auto Components, 8% of the money so far. They are likely to fall together.",
+   "source": "https://github.com/ashueie-ux/sudhir-paper-trader/tree/main/state",
+   "first": "2026-12-28",
+   "days": 1
+  },
+  {
+   "id": "ritu:running:current",
+   "system": "ritu",
+   "side": "good",
+   "area": "running",
+   "title": "Up to date to 28 Dec 2026",
+   "evidence": "Every portfolio booked the latest session.",
+   "source": "https://github.com/ashueie-ux/ritu-paper-trader/tree/main/state",
+   "first": "2026-12-28",
+   "days": 1
+  },
+  {
+   "id": "ritu:running:job-morning",
+   "system": "ritu",
+   "side": "bad",
+   "area": "running",
+   "title": "The morning run failed",
+   "evidence": "Its own status page recorded the failure on 28 Dec 2026.",
+   "source": "https://github.com/ashueie-ux/ritu-paper-trader/tree/main/docs/agents.json",
+   "first": "2026-12-28",
+   "days": 1
+  },
+  {
+   "id": "ritu:data:ledger",
+   "system": "ritu",
+   "side": "good",
+   "area": "data",
+   "title": "The books add up",
+   "evidence": "Cash plus holdings, worked out again here, matches every portfolio's reported value.",
+   "source": "https://github.com/ashueie-ux/ritu-paper-trader/tree/main/state",
+   "first": "2026-12-28",
+   "days": 1
+  },
+  {
+   "id": "ritu:trading:twins",
+   "system": "ritu",
+   "side": "watch",
+   "area": "trading",
+   "title": "All 3 portfolios hold the same stocks",
+   "evidence": "So comparing them says nothing yet about which rule is better.",
+   "source": "https://github.com/ashueie-ux/ritu-paper-trader/tree/main/state",
+   "first": "2026-12-28",
+   "days": 1
+  }
+ ],
+ "shared": [
+  {
+   "symbol": "AEGISLOG",
+   "in": {
+    "darkhorse": {
+     "how": "plans to buy",
+     "value": null
+    },
+    "ritu": {
+     "how": "plans to buy",
+     "value": null
+    }
+   }
+  },
+  {
+   "symbol": "LUMAXTECH",
+   "in": {
+    "darkhorse": {
+     "how": "plans to buy",
+     "value": null
+    },
+    "sudhir": {
+     "how": "holds",
+     "value": 19033
+    }
+   }
+  }
+ ],
+ "trades": [
+  {
+   "system": "sudhir",
+   "date": "2026-12-28",
+   "side": "BUY",
+   "symbol": "LUMAXTECH",
+   "qty": 7.0,
+   "price": 2595.0,
+   "reason": "signal 2026-12-24",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": ""
+  },
+  {
+   "system": "sudhir",
+   "date": "2026-12-28",
+   "side": "BUY",
+   "symbol": "SANSERA",
+   "qty": 4.0,
+   "price": 5400.0,
+   "reason": "signal 2026-12-24",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": ""
+  },
+  {
+   "system": "sudhir",
+   "date": "2026-12-28",
+   "side": "BUY",
+   "symbol": "UNOMINDA",
+   "qty": 17.0,
+   "price": 1335.0,
+   "reason": "signal 2026-12-24",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": ""
+  },
+  {
+   "system": "sudhir",
+   "date": "2026-12-28",
+   "side": "BUY",
+   "symbol": "BELRISE",
+   "qty": 62.0,
+   "price": 294.0,
+   "reason": "signal 2026-12-24",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": ""
+  },
+  {
+   "system": "ritu",
+   "date": "2026-12-28",
+   "side": "BUY",
+   "symbol": "COFORGE",
+   "qty": 11.0,
+   "price": 2180.0,
+   "reason": "retest on 2026-12-24",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": ""
+  }
+ ],
+ "built": "2026-12-28T20:01",
+ "note": {
+  "date": "2026-12-28",
+  "text": "The morning price checks of Sudhir X and Ritu Tank failed on 28 December. Both booked their trades that evening as normal, and both have since added a fallback to NSE prices."
+ },
+ "proposals": [
+  {
+   "id": "P1",
+   "date": "2026-12-28",
+   "status": "waiting",
+   "system": [
+    "chartwallah",
+    "sudhir"
+   ],
+   "kind": "maintenance",
+   "title": "Wait for enough evidence before testing new rules",
+   "problem": "The monthly reviews of Chartwallah and Sudhir X may start a portfolio with changed rules at any time, even after a handful of trades. Dark Horse and Ritu Tank must first reach 63 sessions and 30 closed trades.",
+   "evidence": "Step 3 of agents/improver.md in both repositories has no minimum. The other two check improvement_unlocked first.",
+   "change": "Add the same minimum to both review instructions: 63 sessions and 30 closed trades before any new rule is tried. Trading rules, orders and records stay as they are.",
+   "disproof": "If either agent needs well over a year to close 30 trades, the minimum is too strict for it and should be lowered.",
+   "rollback": "Restore the old text of the two instruction files."
+  }
+ ]
+}
