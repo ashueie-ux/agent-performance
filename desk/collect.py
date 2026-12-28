@@ -1,4 +1,4 @@
-"""Read the four systems. Each adapter turns one repository's files into the same plain records. Nothing here writes to them."""
+"""Read the trading systems. Each adapter turns one repository's files into the same plain records. Nothing here writes to them."""
 import csv, json, subprocess
 from pathlib import Path
 
@@ -80,8 +80,13 @@ def d5(d, c):
     buys = [{"symbol": o["symbol"], "qty": o["qty"]} for o in plan.get("orders", {}).get(lead, []) if o["side"] == "BUY"]
     jobs = js(d, "docs/agents.json", {}).get("jobs", {})
     day = max((r["date"] for r in rows(d, "state/decisions.csv")), default=None)
-    refused = [r for r in rows(d, "state/decisions.csv") if r["date"] == day and r["book"] == lead]
-    return out, buys, plan.get("for"), jobs, js(d, "docs/data.json", {}).get("alerts", []), refused
+    today = [r for r in rows(d, "state/decisions.csv") if r["date"] == day and r["book"] == lead]
+    names, weak = {r["symbol"] for r in today}, [r for r in today if "breadth" in r["why"]]
+    held_back = None
+    if names and {r["symbol"] for r in weak} == names:
+        up, counted = weak[0]["why"].split("breadth ")[1].split(",")[0].split("/")
+        held_back = {"signals": len(names), "up": int(up) / int(counted), "need": .5, "source": "state/decisions.csv"}
+    return out, buys, plan.get("for"), jobs, js(d, "docs/data.json", {}).get("alerts", []), held_back
 
 
 def darkhorse(d, c):
@@ -96,7 +101,7 @@ def darkhorse(d, c):
                         trades(tr, "book", b["id"], b["fee"], "rule"), ps, [r for r in sk if r["book"] == b["id"]], s["cash"]))
     plan = js(d, "state/plan.json", {})
     a = js(d, "state/alerts.json", {})
-    return out, plan.get("books", {}).get(cfg["default"], {}).get("buy", []), plan.get("for"), js(d, "docs/agents.json", {}).get("agents", {}), a.get("alerts", []) + a.get("warnings", []), []
+    return out, plan.get("books", {}).get(cfg["default"], {}).get("buy", []), plan.get("for"), js(d, "docs/agents.json", {}).get("agents", {}), a.get("alerts", []) + a.get("warnings", []), None
 
 
 def sudhir(d, c):
@@ -110,7 +115,7 @@ def sudhir(d, c):
         out.append(book({**b, "label": b["label"].replace(" (default)", "")}, b["id"] == cfg["default"], s["start"], cfg["capital"], s, c["cost"], curve(eq, "portfolio", b["id"]),
                         trades(tr, "portfolio", b["id"], c["cost"]), ps, [r for r in sk if r["portfolio"] == b["id"]], s["cash"]))
     plan = js(d, "state/plan.json", {})
-    return out, plan.get("portfolios", {}).get(cfg["default"], {}).get("buy", []), plan.get("for"), js(d, "docs/agents.json", {}), js(d, "state/alerts.json", {}).get("alerts", []), []
+    return out, plan.get("portfolios", {}).get(cfg["default"], {}).get("buy", []), plan.get("for"), js(d, "docs/agents.json", {}), js(d, "state/alerts.json", {}).get("alerts", []), None
 
 
 def ritu(d, c):
@@ -126,19 +131,37 @@ def ritu(d, c):
     plan = js(d, "state/plan.json", {})
     buys = plan.get("books", {}).get(cfg["default"], {})
     buys = buys.get("buy", []) if isinstance(buys, dict) else []
-    return out, buys, plan.get("for"), js(d, "docs/agents.json", {}), js(d, "state/alerts.json", {}).get("alerts", []), []
+    return out, buys, plan.get("for"), js(d, "docs/agents.json", {}), js(d, "state/alerts.json", {}).get("alerts", []), None
 
 
-ADAPTERS = {"d5": d5, "darkhorse": darkhorse, "sudhir": sudhir, "ritu": ritu}
+def gurjar(d, c):
+    """Fees are on each trade. Slippage is already inside its prices, so they differ a little from NSE's opening price."""
+    cfg, led, out = js(d, "config/books.json"), js(d, "state/ledger.json"), []
+    tr, eq, sk = rows(d, "state/trades.csv"), rows(d, "state/equity.csv"), rows(d, "state/skips.csv")
+    for b in cfg["books"]:
+        s = led["books"].get(b["id"])
+        if not s:
+            continue
+        ps = [pos(k, x, selling=x.get("reason")) for k, x in s["positions"].items()]
+        out.append(book(b, b["id"] == cfg["default"], b.get("start_after") or cfg["start_after"], cfg["capital"], {**s, "last_date": led["last"]}, c["cost"], curve(eq, "book", b["id"]),
+                        trades(tr, "book", b["id"], c["cost"], closed=lambda r: r["closed"] == "1"), ps, [r for r in sk if r["book"] == b["id"]], s["cash"]))
+    plan, a, sig = js(d, "state/plan.json", {}), js(d, "state/alerts.json", {}), js(d, "state/signals.json", {})
+    main = next(b for b in cfg["books"] if b["id"] == cfg["default"])
+    need = {**js(d, "config/rules.json")[main["rules"]], **main["overrides"]}["breadth"]
+    held_back = {"signals": sig["signals"], "up": sig["breadth"], "need": need, "source": "state/signals.json"} if sig and sig["breadth"] < need else None
+    return out, plan.get("books", {}).get(cfg["default"], {}).get("buy", []), plan.get("for"), js(d, "docs/agents.json", {}).get("agents", {}), a.get("alerts", []) + a.get("warnings", []), held_back
+
+
+ADAPTERS = {"d5": d5, "darkhorse": darkhorse, "sudhir": sudhir, "ritu": ritu, "gurjar": gurjar}
 
 
 def read(c, base=CACHE):
     d = Path(base) / c["id"]
-    books, buys, buy_day, jobs, alerts, refused = ADAPTERS[c["adapter"]](d, c)
+    books, buys, buy_day, jobs, alerts, held_back = ADAPTERS[c["adapter"]](d, c)
     if sum(b["default"] for b in books) != 1:
         raise SystemExit(f"{c['name']}: expected one main portfolio, found {sum(b['default'] for b in books)}")
     git = subprocess.run(["git", "-C", str(d), "log", "-1", "--format=%h %cI"], capture_output=True, text=True).stdout.split()
-    return {**c, "books": books, "buys": buys, "buy_day": buy_day, "jobs": jobs, "alerts": alerts, "refused": refused, "commit": git[0] if git else "",
+    return {**c, "books": books, "buys": buys, "buy_day": buy_day, "jobs": jobs, "alerts": alerts, "held_back": held_back, "commit": git[0] if git else "",
             "control": js(d, "config/control.json", {}), "audit": rows(d, "state/audit.csv"), "incidents": rows(d, "state/incidents.csv"),
             "index": {r["date"]: float(r["nifty500"]) for r in rows(d, "data/index.csv") if r["nifty500"]}}
 

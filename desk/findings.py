@@ -103,13 +103,10 @@ def risk(s, m, sectors, cfg, add):
 
 def trading(s, books, cfg, add):
     main, m = next(b for b in s["books"] if b["default"]), next(b for b in books if b["default"])
-    if s["refused"]:
-        names = {r["symbol"] for r in s["refused"]}
-        gate = [r for r in s["refused"] if "breadth" in r["why"]]
-        if gate and len({r["symbol"] for r in gate}) == len(names):
-            a, b = gate[0]["why"].split("breadth ")[1].split(",")[0].split("/")
-            up = share(int(a) / int(b))
-            add("watch", "trading", "gate", f"Passed on {plural(len(names), 'signal')} in a weak market", f"Only {up} of its stocks are in an uptrend and its rule needs more than half. It keeps to its rules, but earns nothing while it waits.", "state/decisions.csv")
+    h = s["held_back"]
+    if h:
+        title = f"Passed on {plural(h['signals'], 'signal')} in a weak market" if h["signals"] else "Not buying while the market is weak"
+        add("watch", "trading", "gate", title, f"{share(h['up'])} of its stocks are in an uptrend and its rule needs {share(h['need'])}. It keeps to its rules, but earns nothing on money that waits.", h["source"])
     if m["sessions"] >= 21 and m["invested"] < 0.2:
         add("watch", "trading", "idle", f"Only {share(m['invested'])} of the money is working", f"After {m['sessions']} sessions. Idle cash earns nothing in these tests.", "state/equity.csv")
     skips = Counter(k["reason"].split(":")[0] for k in main["skips"])
@@ -121,7 +118,7 @@ def trading(s, books, cfg, add):
     if peers and len(twins) == len(peers):
         add("watch", "trading", "twins", f"All {len(peers) + 1} portfolios hold the same stocks", "So comparing them says nothing yet about which rule is better.", "state")
     for b in peers:
-        if min(b["sessions"], m["sessions"]) >= cfg["gate"]["sessions"] and b["start"] == m["start"]:
+        if min(b["sessions"], m["sessions"]) >= s.get("gate", cfg["gate"])["sessions"] and b["start"] == m["start"]:
             better = b["ret"] > m["ret"] and b["fall"] <= m["fall"]
             if better:
                 add("watch", "trading", f"peer-{b['id']}", f"{b['label']} is ahead of the main portfolio", f"{pct(b['ret'])} against {pct(m['ret'])}, and its worst fall is no larger. {b['why']}", "state/equity.csv")
@@ -152,7 +149,7 @@ def price_table(raw):
     out = {}
     for s in raw:
         for b in s["books"]:
-            for t in b["trades"]:
+            for t in b["trades"] if s.get("fills_at_open", True) else []:
                 out.setdefault(("open", t["symbol"], t["date"]), {})[s["id"]] = t["price"]
             for x in b["positions"]:
                 out.setdefault(("close", x["symbol"], b["last_date"]), {})[s["id"]] = x["last"]

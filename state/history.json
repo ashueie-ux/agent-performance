@@ -63,5 +63,20 @@
   "first": "2026-12-28",
   "last": "2026-12-28",
   "days": 1
+ },
+ "gurjar:running:current": {
+  "first": "2026-12-28",
+  "last": "2026-12-28",
+  "days": 1
+ },
+ "gurjar:data:ledger": {
+  "first": "2026-12-28",
+  "last": "2026-12-28",
+  "days": 1
+ },
+ "gurjar:trading:gate": {
+  "first": "2026-12-28",
+  "last": "2026-12-28",
+  "days": 1
  }
 }

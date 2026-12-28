@@ -20,7 +20,7 @@ def book(equities, pnls=(), **k):
 
 
 def system(i, b):
-    return {**CFG["systems"][i], "books": [b], "buys": [], "buy_day": None, "jobs": {}, "alerts": [], "refused": [], "commit": "abc", "control": {}, "audit": [], "incidents": [], "index": INDEX}
+    return {**CFG["systems"][i], "books": [b], "buys": [], "buy_day": None, "jobs": {}, "alerts": [], "held_back": None, "commit": "abc", "control": {}, "audit": [], "incidents": [], "index": INDEX}
 
 
 def page(books, history=None, due="2026-12-28"):
@@ -109,6 +109,19 @@ class Desk(unittest.TestCase):
                 R.change("P1", "done", "skipped the owner")
             R.change("P1", "approved", "yes")
             R.change("P1", "done", "applied")
+
+    def test_a_longer_gate_of_its_own_is_respected(self):
+        long, days = {**CFG["systems"][0], "gate": {"sessions": 90, "closed_trades": 30}}, book([1000 + i for i in range(80)], [5] * 30)
+        self.assertEqual(M.book(days, INDEX, "2026-12-28", CFG)["stage"], "ready")
+        self.assertEqual(M.book(days, INDEX, "2026-12-28", CFG, long["gate"])["stage"], "early")
+
+    def test_prices_with_slippage_are_not_a_data_fault(self):
+        def raw(i, price, **k):
+            b = book([1000], [5])
+            b["trades"][0]["price"] = price
+            return {**system(i, b), **k}
+        self.assertEqual(len(F.price_table([raw(0, 100.0), raw(1, 101.0)])[("open", "S0", DAYS[0])]), 2)
+        self.assertEqual(len(F.price_table([raw(0, 100.0), raw(1, 101.0, fills_at_open=False)])[("open", "S0", DAYS[0])]), 1)
 
     def test_partial_sale_is_not_a_closed_trade(self):
         r = {"book": "B", "date": "2027-01-01", "side": "SELL", "symbol": "A", "qty": "2", "price": "10", "reason": "", "entry_date": "", "pnl": "", "pnl_pct": "", "closed": "0"}

@@ -1,6 +1,6 @@
 """Commands for the scheduled jobs.
 
-  python3 -m desk.run daily                 read the four systems, update the findings and the page
+  python3 -m desk.run daily                 read the trading systems, update the findings and the page
   python3 -m desk.run note "TEXT"           the reviewer's short comment for the page
   python3 -m desk.run propose FILE          add a suggested change from a JSON file
   python3 -m desk.run decide ID approved|declined "THE OWNER'S WORDS"
@@ -45,7 +45,7 @@ def build(raw, sectors, cfg, history, expected):
     """Pure: records in, page data out. `history` maps a finding id to its first and last day and the number of sessions in a row."""
     index = next(s["index"] for s in raw if s["adapter"] == "darkhorse")
     window = max(next(b for b in s["books"] if b["default"])["start"] for s in raw)
-    measured = {s["id"]: [M.book(b, index, window, cfg) for b in s["books"]] for s in raw}
+    measured = {s["id"]: [M.book(b, index, window, cfg, s.get("gate")) for b in s["books"]] for s in raw}
     mains = [{**next(b for b in measured[s["id"]] if b["default"]), "system": s["id"]} for s in raw]
     latest = max(b["last_date"] for b in mains)
     found = F.find(raw, measured, index, sectors, cfg, expected)
@@ -63,7 +63,7 @@ def build(raw, sectors, cfg, history, expected):
     base = M.at(sorted(index.items()), first, None)
     return {"as_of": latest, "window": window, "gate": cfg["gate"], "common_cost": cfg["common_cost"], "rank": M.rank(mains, cfg),
             "index": [[d, round(v / base - 1, 6)] for d, v in sorted(index.items()) if first <= d <= latest],
-            "systems": [{"id": s["id"], "name": s["name"], "style": s["style"], "repo": s["repo"], "commit": s["commit"], "backtest": s["backtest"], "books": measured[s["id"]],
+            "systems": [{"id": s["id"], "name": s["name"], "style": s["style"], "repo": s["repo"], "commit": s["commit"], "gate": s.get("gate", cfg["gate"]), "backtest": s["backtest"], "books": measured[s["id"]],
                          "buys": len({o["symbol"] for o in s["buys"] if o["qty"]}), "buy_day": s["buy_day"]} for s in raw],
             "findings": found, "shared": F.overlap(raw), "trades": trades}
 
@@ -111,7 +111,8 @@ def propose(path):
         for w in who:
             m = next((b for s in page["systems"] if s["id"] == w for b in s["books"] if b["default"]), None)
             if m is None or m["stage"] != "ready":
-                raise SystemExit(f"Refused: {ids[w]['name']} has not reached {C.config()['gate']['sessions']} sessions and {C.config()['gate']['closed_trades']} closed trades. No trading rule may be proposed yet.")
+                g = ids[w].get("gate", C.config()["gate"])
+                raise SystemExit(f"Refused: {ids[w]['name']} has not reached {g['sessions']} sessions and {g['closed_trades']} closed trades. No trading rule may be proposed yet.")
     pid = f"P{len(all_) + 1}"
     write(STATE / "proposals.json", all_ + [{"id": pid, "date": str(now().date()), "status": "waiting", **{k: new[k] for k in NEED}, "system": who}])
     render()

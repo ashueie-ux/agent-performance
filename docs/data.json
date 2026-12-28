@@ -24,6 +24,10 @@
    "style": "Buys the first dip after a breakout",
    "repo": "ashueie-ux/d5-paper-trader",
    "commit": "a1c54be",
+   "gate": {
+    "sessions": 63,
+    "closed_trades": 30
+   },
    "backtest": {
     "years": "2021 to 2026",
     "yearly": 0.2777,
@@ -82,6 +86,10 @@
    "style": "36 momentum rules side by side",
    "repo": "ashueie-ux/dark-horse-paper-trader",
    "commit": "67fafe2",
+   "gate": {
+    "sessions": 63,
+    "closed_trades": 30
+   },
    "backtest": {
     "years": "2015 to 2026",
     "yearly": 0.3161,
@@ -180,6 +188,10 @@
    "style": "Strong stocks in strong sectors",
    "repo": "ashueie-ux/sudhir-paper-trader",
    "commit": "f799056",
+   "gate": {
+    "sessions": 63,
+    "closed_trades": 30
+   },
    "backtest": {
     "years": "2020 to 2026",
     "yearly": 0.207,
@@ -528,6 +540,10 @@
    "style": "Weekly breakouts, bought on a quiet retest",
    "repo": "ashueie-ux/ritu-paper-trader",
    "commit": "f086bf9",
+   "gate": {
+    "sessions": 63,
+    "closed_trades": 30
+   },
    "backtest": {
     "years": "2017 to 2026",
     "yearly": 0.125,
@@ -704,6 +720,108 @@
    ],
    "buys": 2,
    "buy_day": "2026-12-29"
+  },
+  {
+   "id": "gurjar",
+   "name": "Gurjar",
+   "style": "Buys tight ranges that break out on volume",
+   "repo": "ashueie-ux/gurjar-paper-trader",
+   "commit": "d7e9ee7",
+   "gate": {
+    "sessions": 126,
+    "closed_trades": 30
+   },
+   "backtest": {
+    "years": "2022 to 2026",
+    "yearly": 0.18,
+    "fall": 0.182,
+    "file": "research/backtest-audit.md",
+    "caveat": "Fitted after about 50,000 settings were tried. The best 5 of 135 trades made 72% of the profit"
+   },
+   "books": [
+    {
+     "id": "V3",
+     "label": "Version 3",
+     "why": "The final rules, unchanged. They were chosen after seeing all the test years",
+     "default": true,
+     "retired": false,
+     "start": "2026-12-28",
+     "last_date": "2026-12-28",
+     "equity": 1000000,
+     "capital": 1000000,
+     "ret": 0.0,
+     "ret_equal": 0.0,
+     "cost_rate": 0.0025,
+     "costs": 0,
+     "index_ret": 0.0,
+     "fall": 0.0,
+     "invested": 0.0,
+     "sessions": 0,
+     "closed": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "avg_pnl": null,
+     "realised": 0,
+     "unrealised": 0,
+     "window": {
+      "ret": 0.0,
+      "fall": 0.0,
+      "sessions": 0,
+      "score": null
+     },
+     "stage": "early",
+     "curve": [
+      [
+       "2026-12-28",
+       0.0
+      ]
+     ],
+     "held": []
+    },
+    {
+     "id": "V1",
+     "label": "His rules",
+     "why": "Version 1, the rules as he posted them. It shows whether our changes really help",
+     "default": false,
+     "retired": false,
+     "start": "2026-12-28",
+     "last_date": "2026-12-28",
+     "equity": 1000000,
+     "capital": 1000000,
+     "ret": 0.0,
+     "ret_equal": 0.0,
+     "cost_rate": 0.0025,
+     "costs": 0,
+     "index_ret": 0.0,
+     "fall": 0.0,
+     "invested": 0.0,
+     "sessions": 0,
+     "closed": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "avg_pnl": null,
+     "realised": 0,
+     "unrealised": 0,
+     "window": {
+      "ret": 0.0,
+      "fall": 0.0,
+      "sessions": 0,
+      "score": null
+     },
+     "stage": "early",
+     "curve": [
+      [
+       "2026-12-28",
+       0.0
+      ]
+     ],
+     "held": []
+    }
+   ],
+   "buys": 0,
+   "buy_day": "2026-12-29"
   }
  ],
  "findings": [
@@ -735,7 +853,7 @@
    "side": "watch",
    "area": "trading",
    "title": "Passed on 3 signals in a weak market",
-   "evidence": "Only 41% of its stocks are in an uptrend and its rule needs more than half. It keeps to its rules, but earns nothing while it waits.",
+   "evidence": "41% of its stocks are in an uptrend and its rule needs 50%. It keeps to its rules, but earns nothing on money that waits.",
    "source": "https://github.com/ashueie-ux/d5-paper-trader/tree/main/state/decisions.csv",
    "first": "2026-12-28",
    "days": 1
@@ -849,6 +967,39 @@
    "source": "https://github.com/ashueie-ux/ritu-paper-trader/tree/main/state",
    "first": "2026-12-28",
    "days": 1
+  },
+  {
+   "id": "gurjar:running:current",
+   "system": "gurjar",
+   "side": "good",
+   "area": "running",
+   "title": "Up to date to 28 Dec 2026",
+   "evidence": "Every portfolio booked the latest session.",
+   "source": "https://github.com/ashueie-ux/gurjar-paper-trader/tree/main/state",
+   "first": "2026-12-28",
+   "days": 1
+  },
+  {
+   "id": "gurjar:data:ledger",
+   "system": "gurjar",
+   "side": "good",
+   "area": "data",
+   "title": "The books add up",
+   "evidence": "Cash plus holdings, worked out again here, matches every portfolio's reported value.",
+   "source": "https://github.com/ashueie-ux/gurjar-paper-trader/tree/main/state",
+   "first": "2026-12-28",
+   "days": 1
+  },
+  {
+   "id": "gurjar:trading:gate",
+   "system": "gurjar",
+   "side": "watch",
+   "area": "trading",
+   "title": "Not buying while the market is weak",
+   "evidence": "41% of its stocks are in an uptrend and its rule needs 50%. It keeps to its rules, but earns nothing on money that waits.",
+   "source": "https://github.com/ashueie-ux/gurjar-paper-trader/tree/main/state/signals.json",
+   "first": "2026-12-28",
+   "days": 1
   }
  ],
  "shared": [
@@ -941,7 +1092,7 @@
    "sub": ""
   }
  ],
- "built": "2026-12-28T20:50",
+ "built": "2026-12-29T03:00",
  "note": {
   "date": "2026-12-28",
   "text": "The morning price checks of Sudhir X and Ritu Tank failed on 28 December. Both booked their trades that evening as normal, and both have since added a fallback to NSE prices."
