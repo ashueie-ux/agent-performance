@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "window": "2026-12-28",
  "gate": {
   "sessions": 63,
@@ -15,6 +15,10 @@
   [
    "2026-12-28",
    0.003095
+  ],
+  [
+   "2026-12-29",
+   -0.000306
   ]
  ],
  "systems": [
@@ -23,7 +27,7 @@
    "name": "Chartwallah",
    "style": "Buys the first dip after a breakout",
    "repo": "ashueie-ux/d5-paper-trader",
-   "commit": "a1c54be",
+   "commit": "909c5e9",
    "gate": {
     "sessions": 63,
     "closed_trades": 30
@@ -43,17 +47,17 @@
      "default": true,
      "retired": false,
      "start": "2026-12-28",
-     "last_date": "2026-12-28",
+     "last_date": "2026-12-29",
      "equity": 1000000.0,
      "capital": 1000000,
      "ret": 0.0,
      "ret_equal": 0.0,
      "cost_rate": 0.003,
      "costs": 0,
-     "index_ret": 0.0,
+     "index_ret": -0.003391287130381282,
      "fall": 0.0,
      "invested": 0.0,
-     "sessions": 0,
+     "sessions": 1,
      "closed": 0,
      "win_rate": null,
      "avg_win": null,
@@ -64,7 +68,7 @@
      "window": {
       "ret": 0.0,
       "fall": 0.0,
-      "sessions": 0,
+      "sessions": 1,
       "score": null
      },
      "stage": "early",
@@ -72,20 +76,24 @@
       [
        "2026-12-28",
        0.0
+      ],
+      [
+       "2026-12-29",
+       0.0
       ]
      ],
      "held": []
     }
    ],
    "buys": 0,
-   "buy_day": "2026-12-29"
+   "buy_day": "2026-12-30"
   },
   {
    "id": "darkhorse",
    "name": "Dark Horse",
    "style": "36 momentum rules side by side",
    "repo": "ashueie-ux/dark-horse-paper-trader",
-   "commit": "67fafe2",
+   "commit": "38e04e1",
    "gate": {
     "sessions": 63,
     "closed_trades": 30
@@ -105,38 +113,103 @@
      "default": true,
      "retired": false,
      "start": "2026-12-28",
-     "last_date": "2026-12-28",
-     "equity": 1000000,
+     "last_date": "2026-12-29",
+     "equity": 998174.82,
      "capital": 1000000,
-     "ret": 0.0,
-     "ret_equal": 0.0,
+     "ret": -0.0018251818000000197,
+     "ret_equal": -0.0015562213499999977,
      "cost_rate": 0.004,
-     "costs": 0,
-     "index_ret": 0.0,
-     "fall": 0.0,
-     "invested": 0.0,
-     "sessions": 0,
+     "costs": 1075.84,
+     "index_ret": -0.003391287130381282,
+     "fall": 0.0018251800000000928,
+     "invested": 0.2687015391589048,
+     "sessions": 1,
      "closed": 0,
      "win_rate": null,
      "avg_win": null,
      "avg_loss": null,
      "avg_pnl": null,
      "realised": 0,
-     "unrealised": 0,
+     "unrealised": -749.3400000000438,
      "window": {
-      "ret": 0.0,
-      "fall": 0.0,
-      "sessions": 0,
-      "score": null
+      "ret": -0.0018251800000000928,
+      "fall": 0.0018251800000000928,
+      "sessions": 1,
+      "score": -1.0
      },
      "stage": "early",
      "curve": [
       [
        "2026-12-28",
        0.0
+      ],
+      [
+       "2026-12-29",
+       -0.001825
       ]
      ],
-     "held": []
+     "held": [
+      {
+       "symbol": "SHREEJISPG",
+       "qty": 119,
+       "cost": 92754.55000000002,
+       "value": 90445.94999999998,
+       "since": "2026-12-29",
+       "sector": null,
+       "last": 760.05,
+       "selling": false
+      },
+      {
+       "symbol": "LUMAXTECH",
+       "qty": 29,
+       "cost": 78880.0,
+       "value": 79651.4,
+       "since": "2026-12-29",
+       "sector": null,
+       "last": 2746.6,
+       "selling": false
+      },
+      {
+       "symbol": "POLYMED",
+       "qty": 22,
+       "cost": 43564.4,
+       "value": 43604.0,
+       "since": "2026-12-29",
+       "sector": null,
+       "last": 1982.0,
+       "selling": false
+      },
+      {
+       "symbol": "TIMETECHNO",
+       "qty": 144,
+       "cost": 29664.0,
+       "value": 29979.36,
+       "since": "2026-12-29",
+       "sector": null,
+       "last": 208.19,
+       "selling": false
+      },
+      {
+       "symbol": "AEGISLOG",
+       "qty": 9,
+       "cost": 13878.0,
+       "value": 14045.399999999998,
+       "since": "2026-12-29",
+       "sector": null,
+       "last": 1560.6,
+       "selling": false
+      },
+      {
+       "symbol": "AETHER",
+       "qty": 5,
+       "cost": 10219.5,
+       "value": 10485.0,
+       "since": "2026-12-29",
+       "sector": null,
+       "last": 2097.0,
+       "selling": false
+      }
+     ]
     },
     {
      "id": "N",
@@ -145,49 +218,134 @@
      "default": false,
      "retired": false,
      "start": "2026-12-28",
-     "last_date": "2026-12-28",
-     "equity": 1000000,
+     "last_date": "2026-12-29",
+     "equity": 999284.89,
      "capital": 1000000,
-     "ret": 0.0,
-     "ret_equal": 0.0,
+     "ret": -0.0007151141999999222,
+     "ret_equal": -0.00096453129999996,
      "cost_rate": 0.002,
-     "costs": 0,
-     "index_ret": 0.0,
-     "fall": 0.0,
-     "invested": 0.0,
-     "sessions": 0,
+     "costs": 498.83,
+     "index_ret": -0.003391287130381282,
+     "fall": 0.0007151100000000188,
+     "invested": 0.24937915457462034,
+     "sessions": 1,
      "closed": 0,
      "win_rate": null,
      "avg_win": null,
      "avg_loss": null,
      "avg_pnl": null,
      "realised": 0,
-     "unrealised": 0,
+     "unrealised": -216.2800000000043,
      "window": {
-      "ret": 0.0,
-      "fall": 0.0,
-      "sessions": 0,
-      "score": null
+      "ret": -0.0007151100000000188,
+      "fall": 0.0007151100000000188,
+      "sessions": 1,
+      "score": -1.0
      },
      "stage": "early",
      "curve": [
       [
        "2026-12-28",
        0.0
+      ],
+      [
+       "2026-12-29",
+       -0.000715
       ]
      ],
-     "held": []
+     "held": [
+      {
+       "symbol": "DIACABS",
+       "qty": 163,
+       "cost": 65314.1,
+       "value": 64931.05,
+       "since": "2026-12-29",
+       "sector": null,
+       "last": 398.35,
+       "selling": false
+      },
+      {
+       "symbol": "BELRISE",
+       "qty": 189,
+       "cost": 54923.40000000001,
+       "value": 54380.97,
+       "since": "2026-12-29",
+       "sector": null,
+       "last": 287.73,
+       "selling": false
+      },
+      {
+       "symbol": "COFORGE",
+       "qty": 21,
+       "cost": 46662.0,
+       "value": 47208.0,
+       "since": "2026-12-29",
+       "sector": null,
+       "last": 2248.0,
+       "selling": false
+      },
+      {
+       "symbol": "ANANDRATHI",
+       "qty": 15,
+       "cost": 37275.0,
+       "value": 37275.0,
+       "since": "2026-12-29",
+       "sector": null,
+       "last": 2485.0,
+       "selling": false
+      },
+      {
+       "symbol": "INDHOTEL",
+       "qty": 18,
+       "cost": 16173.0,
+       "value": 16398.0,
+       "since": "2026-12-29",
+       "sector": null,
+       "last": 911.0,
+       "selling": false
+      },
+      {
+       "symbol": "KOTAKBANK",
+       "qty": 31,
+       "cost": 16138.6,
+       "value": 15996.0,
+       "since": "2026-12-29",
+       "sector": null,
+       "last": 516.0,
+       "selling": false
+      },
+      {
+       "symbol": "LUMAXTECH",
+       "qty": 3,
+       "cost": 8160.0,
+       "value": 8239.8,
+       "since": "2026-12-29",
+       "sector": null,
+       "last": 2746.6,
+       "selling": false
+      },
+      {
+       "symbol": "TITAN",
+       "qty": 1,
+       "cost": 4771.0,
+       "value": 4772.0,
+       "since": "2026-12-29",
+       "sector": null,
+       "last": 4772.0,
+       "selling": false
+      }
+     ]
     }
    ],
-   "buys": 6,
-   "buy_day": "2026-12-29"
+   "buys": 2,
+   "buy_day": "2026-12-30"
   },
   {
    "id": "sudhir",
    "name": "Sudhir X",
    "style": "Strong stocks in strong sectors",
    "repo": "ashueie-ux/sudhir-paper-trader",
-   "commit": "f799056",
+   "commit": "4c2941b",
    "gate": {
     "sessions": 63,
     "closed_trades": 30
@@ -207,28 +365,28 @@
      "default": true,
      "retired": false,
      "start": "2026-12-24",
-     "last_date": "2026-12-28",
-     "equity": 1001165.54,
+     "last_date": "2026-12-29",
+     "equity": 1001251.28,
      "capital": 1000000,
-     "ret": 0.0011655440000000183,
-     "ret_equal": 0.0010848560000000784,
+     "ret": 0.0012512840000000747,
+     "ret_equal": 0.0011705960000001348,
      "cost_rate": 0.002,
      "costs": 161.38,
-     "index_ret": 0.003095412661822561,
+     "index_ret": -0.0003063719016820343,
      "fall": 0.0,
-     "invested": 0.08191943928905332,
-     "sessions": 1,
+     "invested": 0.08199805714306585,
+     "sessions": 2,
      "closed": 0,
      "win_rate": null,
      "avg_win": null,
      "avg_loss": null,
      "avg_pnl": null,
      "realised": 0,
-     "unrealised": 1326.920000000002,
+     "unrealised": 1412.6600000000035,
      "window": {
-      "ret": 0.0,
+      "ret": 8.564018294121567e-05,
       "fall": 0.0,
-      "sessions": 0,
+      "sessions": 1,
       "score": null
      },
      "stage": "early",
@@ -240,6 +398,10 @@
       [
        "2026-12-28",
        0.001166
+      ],
+      [
+       "2026-12-29",
+       0.001251
       ]
      ],
      "held": [
@@ -247,40 +409,40 @@
        "symbol": "UNOMINDA",
        "qty": 17,
        "cost": 22695.0,
-       "value": 23630.0,
+       "value": 23970.0,
        "since": "2026-12-28",
        "sector": "Automobile and Auto Components",
-       "last": 1390.0,
+       "last": 1410.0,
        "selling": false
       },
       {
        "symbol": "SANSERA",
        "qty": 4,
        "cost": 21600.0,
-       "value": 21399.2,
+       "value": 21065.2,
        "since": "2026-12-28",
        "sector": "Automobile and Auto Components",
-       "last": 5349.8,
+       "last": 5266.3,
        "selling": false
       },
       {
        "symbol": "LUMAXTECH",
        "qty": 7,
        "cost": 18165.0,
-       "value": 19033.0,
+       "value": 19226.2,
        "since": "2026-12-28",
        "sector": "Automobile and Auto Components",
-       "last": 2719.0,
+       "last": 2746.6,
        "selling": false
       },
       {
        "symbol": "BELRISE",
        "qty": 62,
        "cost": 18228.0,
-       "value": 17952.72,
+       "value": 17839.260000000002,
        "since": "2026-12-28",
        "sector": "Automobile and Auto Components",
-       "last": 289.56,
+       "last": 287.73,
        "selling": false
       }
      ]
@@ -292,28 +454,28 @@
      "default": false,
      "retired": false,
      "start": "2026-12-24",
-     "last_date": "2026-12-28",
-     "equity": 1001344.88,
+     "last_date": "2026-12-29",
+     "equity": 1001465.56,
      "capital": 1000000,
-     "ret": 0.0013448780000000493,
-     "ret_equal": 0.0012511969999999817,
+     "ret": 0.0014655580000000334,
+     "ret_equal": 0.0013718770000001879,
      "cost_rate": 0.002,
      "costs": 187.36,
-     "index_ret": 0.003095412661822561,
+     "index_ret": -0.0003063719016820343,
      "fall": 0.0,
-     "invested": 0.09508536178880822,
-     "sessions": 1,
+     "invested": 0.0951944070751558,
+     "sessions": 2,
      "closed": 0,
      "win_rate": null,
      "avg_win": null,
      "avg_loss": null,
      "avg_pnl": null,
      "realised": 0,
-     "unrealised": 1532.2400000000016,
+     "unrealised": 1652.9199999999983,
      "window": {
-      "ret": 0.0,
+      "ret": 0.00012051791786271693,
       "fall": 0.0,
-      "sessions": 0,
+      "sessions": 1,
       "score": null
      },
      "stage": "early",
@@ -325,6 +487,10 @@
       [
        "2026-12-28",
        0.001345
+      ],
+      [
+       "2026-12-29",
+       0.001466
       ]
      ],
      "held": [
@@ -332,40 +498,40 @@
        "symbol": "UNOMINDA",
        "qty": 18,
        "cost": 24030.0,
-       "value": 25020.0,
+       "value": 25380.0,
        "since": "2026-12-28",
        "sector": "Automobile and Auto Components",
-       "last": 1390.0,
+       "last": 1410.0,
        "selling": false
       },
       {
        "symbol": "LUMAXTECH",
        "qty": 9,
        "cost": 23355.0,
-       "value": 24471.0,
+       "value": 24719.399999999998,
        "since": "2026-12-28",
        "sector": "Automobile and Auto Components",
-       "last": 2719.0,
+       "last": 2746.6,
        "selling": false
       },
       {
        "symbol": "BELRISE",
        "qty": 84,
        "cost": 24696.0,
-       "value": 24323.04,
+       "value": 24169.32,
        "since": "2026-12-28",
        "sector": "Automobile and Auto Components",
-       "last": 289.56,
+       "last": 287.73,
        "selling": false
       },
       {
        "symbol": "SANSERA",
        "qty": 4,
        "cost": 21600.0,
-       "value": 21399.2,
+       "value": 21065.2,
        "since": "2026-12-28",
        "sector": "Automobile and Auto Components",
-       "last": 5349.8,
+       "last": 5266.3,
        "selling": false
       }
      ]
@@ -377,28 +543,28 @@
      "default": false,
      "retired": false,
      "start": "2026-12-24",
-     "last_date": "2026-12-28",
-     "equity": 1001344.88,
+     "last_date": "2026-12-29",
+     "equity": 1001465.56,
      "capital": 1000000,
-     "ret": 0.0013448780000000493,
-     "ret_equal": 0.0012511969999999817,
+     "ret": 0.0014655580000000334,
+     "ret_equal": 0.0013718770000001879,
      "cost_rate": 0.002,
      "costs": 187.36,
-     "index_ret": 0.003095412661822561,
+     "index_ret": -0.0003063719016820343,
      "fall": 0.0,
-     "invested": 0.09508536178880822,
-     "sessions": 1,
+     "invested": 0.0951944070751558,
+     "sessions": 2,
      "closed": 0,
      "win_rate": null,
      "avg_win": null,
      "avg_loss": null,
      "avg_pnl": null,
      "realised": 0,
-     "unrealised": 1532.2400000000016,
+     "unrealised": 1652.9199999999983,
      "window": {
-      "ret": 0.0,
+      "ret": 0.00012051791786271693,
       "fall": 0.0,
-      "sessions": 0,
+      "sessions": 1,
       "score": null
      },
      "stage": "early",
@@ -410,6 +576,10 @@
       [
        "2026-12-28",
        0.001345
+      ],
+      [
+       "2026-12-29",
+       0.001466
       ]
      ],
      "held": [
@@ -417,40 +587,40 @@
        "symbol": "UNOMINDA",
        "qty": 18,
        "cost": 24030.0,
-       "value": 25020.0,
+       "value": 25380.0,
        "since": "2026-12-28",
        "sector": "Automobile and Auto Components",
-       "last": 1390.0,
+       "last": 1410.0,
        "selling": false
       },
       {
        "symbol": "LUMAXTECH",
        "qty": 9,
        "cost": 23355.0,
-       "value": 24471.0,
+       "value": 24719.399999999998,
        "since": "2026-12-28",
        "sector": "Automobile and Auto Components",
-       "last": 2719.0,
+       "last": 2746.6,
        "selling": false
       },
       {
        "symbol": "BELRISE",
        "qty": 84,
        "cost": 24696.0,
-       "value": 24323.04,
+       "value": 24169.32,
        "since": "2026-12-28",
        "sector": "Automobile and Auto Components",
-       "last": 289.56,
+       "last": 287.73,
        "selling": false
       },
       {
        "symbol": "SANSERA",
        "qty": 4,
        "cost": 21600.0,
-       "value": 21399.2,
+       "value": 21065.2,
        "since": "2026-12-28",
        "sector": "Automobile and Auto Components",
-       "last": 5349.8,
+       "last": 5266.3,
        "selling": false
       }
      ]
@@ -462,28 +632,28 @@
      "default": false,
      "retired": false,
      "start": "2026-12-24",
-     "last_date": "2026-12-28",
-     "equity": 1001477.28,
+     "last_date": "2026-12-29",
+     "equity": 1001676.48,
      "capital": 1000000,
-     "ret": 0.0014772800000000252,
-     "ret_equal": 0.0014148200000001498,
+     "ret": 0.0016764800000002023,
+     "ret_equal": 0.0016140200000001048,
      "cost_rate": 0.002,
      "costs": 124.92,
-     "index_ret": 0.003095412661822561,
+     "index_ret": -0.0003063719016820343,
      "fall": 0.0,
-     "invested": 0.06396770179349442,
-     "sessions": 1,
+     "invested": 0.06415384735798135,
+     "sessions": 2,
      "closed": 0,
      "win_rate": null,
      "avg_win": null,
      "avg_loss": null,
      "avg_pnl": null,
      "realised": 0,
-     "unrealised": 1602.2000000000007,
+     "unrealised": 1801.4000000000015,
      "window": {
-      "ret": 0.0,
+      "ret": 0.00019890615990814098,
       "fall": 0.0,
-      "sessions": 0,
+      "sessions": 1,
       "score": null
      },
      "stage": "early",
@@ -495,6 +665,10 @@
       [
        "2026-12-28",
        0.001477
+      ],
+      [
+       "2026-12-29",
+       0.001676
       ]
      ],
      "held": [
@@ -502,44 +676,44 @@
        "symbol": "UNOMINDA",
        "qty": 17,
        "cost": 22695.0,
-       "value": 23630.0,
+       "value": 23970.0,
        "since": "2026-12-28",
        "sector": "Automobile and Auto Components",
-       "last": 1390.0,
+       "last": 1410.0,
        "selling": false
       },
       {
        "symbol": "SANSERA",
        "qty": 4,
        "cost": 21600.0,
-       "value": 21399.2,
+       "value": 21065.2,
        "since": "2026-12-28",
        "sector": "Automobile and Auto Components",
-       "last": 5349.8,
+       "last": 5266.3,
        "selling": false
       },
       {
        "symbol": "LUMAXTECH",
        "qty": 7,
        "cost": 18165.0,
-       "value": 19033.0,
+       "value": 19226.2,
        "since": "2026-12-28",
        "sector": "Automobile and Auto Components",
-       "last": 2719.0,
+       "last": 2746.6,
        "selling": false
       }
      ]
     }
    ],
    "buys": 0,
-   "buy_day": "2026-12-29"
+   "buy_day": "2026-12-30"
   },
   {
    "id": "ritu",
    "name": "Ritu Tank",
    "style": "Weekly breakouts, bought on a quiet retest",
    "repo": "ashueie-ux/ritu-paper-trader",
-   "commit": "f086bf9",
+   "commit": "756afa5",
    "gate": {
     "sessions": 63,
     "closed_trades": 30
@@ -559,28 +733,28 @@
      "default": false,
      "retired": false,
      "start": "2026-12-24",
-     "last_date": "2026-12-28",
-     "equity": 1000414.04,
+     "last_date": "2026-12-29",
+     "equity": 1000900.18,
      "capital": 1000000,
-     "ret": 0.0004140400000001154,
-     "ret_equal": 0.0003900599999999699,
+     "ret": 0.0009001840000000261,
+     "ret_equal": 0.0008534760000000752,
      "cost_rate": 0.002,
-     "costs": 47.96,
-     "index_ret": 0.003095412661822561,
+     "costs": 93.42,
+     "index_ret": -0.0003063719016820343,
      "fall": 0.0,
-     "invested": 0.024431884222656408,
-     "sessions": 1,
+     "invested": 0.047658698402237465,
+     "sessions": 2,
      "closed": 0,
      "win_rate": null,
      "avg_win": null,
      "avg_loss": null,
      "avg_pnl": null,
      "realised": 0,
-     "unrealised": 462.0,
+     "unrealised": 993.5999999999985,
      "window": {
-      "ret": 0.0,
+      "ret": 0.00048593880189851113,
       "fall": 0.0,
-      "sessions": 0,
+      "sessions": 1,
       "score": null
      },
      "stage": "early",
@@ -592,6 +766,10 @@
       [
        "2026-12-28",
        0.000414
+      ],
+      [
+       "2026-12-29",
+       0.0009
       ]
      ],
      "held": [
@@ -599,10 +777,20 @@
        "symbol": "COFORGE",
        "qty": 11,
        "cost": 23980.0,
-       "value": 24442.0,
+       "value": 24728.0,
        "since": "2026-12-28",
        "sector": null,
-       "last": 2222.0,
+       "last": 2248.0,
+       "selling": false
+      },
+      {
+       "symbol": "LAURUSLABS",
+       "qty": 8,
+       "cost": 22728.0,
+       "value": 22973.6,
+       "since": "2026-12-29",
+       "sector": null,
+       "last": 2871.7,
        "selling": false
       }
      ]
@@ -614,28 +802,28 @@
      "default": true,
      "retired": false,
      "start": "2026-12-24",
-     "last_date": "2026-12-28",
-     "equity": 1000414.04,
+     "last_date": "2026-12-29",
+     "equity": 1000900.18,
      "capital": 1000000,
-     "ret": 0.0004140400000001154,
-     "ret_equal": 0.0003900599999999699,
+     "ret": 0.0009001840000000261,
+     "ret_equal": 0.0008534760000000752,
      "cost_rate": 0.002,
-     "costs": 47.96,
-     "index_ret": 0.003095412661822561,
+     "costs": 93.42,
+     "index_ret": -0.0003063719016820343,
      "fall": 0.0,
-     "invested": 0.024431884222656408,
-     "sessions": 1,
+     "invested": 0.047658698402237465,
+     "sessions": 2,
      "closed": 0,
      "win_rate": null,
      "avg_win": null,
      "avg_loss": null,
      "avg_pnl": null,
      "realised": 0,
-     "unrealised": 462.0,
+     "unrealised": 993.5999999999985,
      "window": {
-      "ret": 0.0,
+      "ret": 0.00048593880189851113,
       "fall": 0.0,
-      "sessions": 0,
+      "sessions": 1,
       "score": null
      },
      "stage": "early",
@@ -647,6 +835,10 @@
       [
        "2026-12-28",
        0.000414
+      ],
+      [
+       "2026-12-29",
+       0.0009
       ]
      ],
      "held": [
@@ -654,10 +846,20 @@
        "symbol": "COFORGE",
        "qty": 11,
        "cost": 23980.0,
-       "value": 24442.0,
+       "value": 24728.0,
        "since": "2026-12-28",
        "sector": null,
-       "last": 2222.0,
+       "last": 2248.0,
+       "selling": false
+      },
+      {
+       "symbol": "LAURUSLABS",
+       "qty": 8,
+       "cost": 22728.0,
+       "value": 22973.6,
+       "since": "2026-12-29",
+       "sector": null,
+       "last": 2871.7,
        "selling": false
       }
      ]
@@ -669,28 +871,28 @@
      "default": false,
      "retired": false,
      "start": "2026-12-24",
-     "last_date": "2026-12-28",
-     "equity": 1000414.04,
+     "last_date": "2026-12-29",
+     "equity": 1000900.18,
      "capital": 1000000,
-     "ret": 0.0004140400000001154,
-     "ret_equal": 0.0003900599999999699,
+     "ret": 0.0009001840000000261,
+     "ret_equal": 0.0008534760000000752,
      "cost_rate": 0.002,
-     "costs": 47.96,
-     "index_ret": 0.003095412661822561,
+     "costs": 93.42,
+     "index_ret": -0.0003063719016820343,
      "fall": 0.0,
-     "invested": 0.024431884222656408,
-     "sessions": 1,
+     "invested": 0.047658698402237465,
+     "sessions": 2,
      "closed": 0,
      "win_rate": null,
      "avg_win": null,
      "avg_loss": null,
      "avg_pnl": null,
      "realised": 0,
-     "unrealised": 462.0,
+     "unrealised": 993.5999999999985,
      "window": {
-      "ret": 0.0,
+      "ret": 0.00048593880189851113,
       "fall": 0.0,
-      "sessions": 0,
+      "sessions": 1,
       "score": null
      },
      "stage": "early",
@@ -702,6 +904,10 @@
       [
        "2026-12-28",
        0.000414
+      ],
+      [
+       "2026-12-29",
+       0.0009
       ]
      ],
      "held": [
@@ -709,24 +915,34 @@
        "symbol": "COFORGE",
        "qty": 11,
        "cost": 23980.0,
-       "value": 24442.0,
+       "value": 24728.0,
        "since": "2026-12-28",
        "sector": null,
-       "last": 2222.0,
+       "last": 2248.0,
+       "selling": false
+      },
+      {
+       "symbol": "LAURUSLABS",
+       "qty": 8,
+       "cost": 22728.0,
+       "value": 22973.6,
+       "since": "2026-12-29",
+       "sector": null,
+       "last": 2871.7,
        "selling": false
       }
      ]
     }
    ],
-   "buys": 2,
-   "buy_day": "2026-12-29"
+   "buys": 0,
+   "buy_day": "2026-12-30"
   },
   {
    "id": "gurjar",
    "name": "Gurjar",
    "style": "Buys tight ranges that break out on volume",
    "repo": "ashueie-ux/gurjar-paper-trader",
-   "commit": "d7e9ee7",
+   "commit": "1e13fb3",
    "gate": {
     "sessions": 126,
     "closed_trades": 30
@@ -746,17 +962,17 @@
      "default": true,
      "retired": false,
      "start": "2026-12-28",
-     "last_date": "2026-12-28",
+     "last_date": "2026-12-29",
      "equity": 1000000,
      "capital": 1000000,
      "ret": 0.0,
      "ret_equal": 0.0,
      "cost_rate": 0.0025,
      "costs": 0,
-     "index_ret": 0.0,
+     "index_ret": -0.003391287130381282,
      "fall": 0.0,
      "invested": 0.0,
-     "sessions": 0,
+     "sessions": 1,
      "closed": 0,
      "win_rate": null,
      "avg_win": null,
@@ -767,13 +983,17 @@
      "window": {
       "ret": 0.0,
       "fall": 0.0,
-      "sessions": 0,
+      "sessions": 1,
       "score": null
      },
      "stage": "early",
      "curve": [
       [
        "2026-12-28",
+       0.0
+      ],
+      [
+       "2026-12-29",
        0.0
       ]
      ],
@@ -786,17 +1006,17 @@
      "default": false,
      "retired": false,
      "start": "2026-12-28",
-     "last_date": "2026-12-28",
+     "last_date": "2026-12-29",
      "equity": 1000000,
      "capital": 1000000,
      "ret": 0.0,
      "ret_equal": 0.0,
      "cost_rate": 0.0025,
      "costs": 0,
-     "index_ret": 0.0,
+     "index_ret": -0.003391287130381282,
      "fall": 0.0,
      "invested": 0.0,
-     "sessions": 0,
+     "sessions": 1,
      "closed": 0,
      "win_rate": null,
      "avg_win": null,
@@ -807,7 +1027,7 @@
      "window": {
       "ret": 0.0,
       "fall": 0.0,
-      "sessions": 0,
+      "sessions": 1,
       "score": null
      },
      "stage": "early",
@@ -815,13 +1035,17 @@
       [
        "2026-12-28",
        0.0
+      ],
+      [
+       "2026-12-29",
+       0.0
       ]
      ],
      "held": []
     }
    ],
    "buys": 0,
-   "buy_day": "2026-12-29"
+   "buy_day": "2026-12-30"
   },
   {
    "id": "sneha",
@@ -892,11 +1116,11 @@
    "system": "chartwallah",
    "side": "good",
    "area": "running",
-   "title": "Up to date to 28 Dec 2026",
+   "title": "Up to date to 29 Dec 2026",
    "evidence": "Every portfolio booked the latest session.",
    "source": "https://github.com/ashueie-ux/d5-paper-trader/tree/main/state",
    "first": "2026-12-28",
-   "days": 1
+   "days": 2
   },
   {
    "id": "chartwallah:data:ledger",
@@ -907,7 +1131,7 @@
    "evidence": "Cash plus holdings, worked out again here, matches every portfolio's reported value.",
    "source": "https://github.com/ashueie-ux/d5-paper-trader/tree/main/state",
    "first": "2026-12-28",
-   "days": 1
+   "days": 2
   },
   {
    "id": "chartwallah:trading:gate",
@@ -918,18 +1142,18 @@
    "evidence": "41% of its stocks are in an uptrend and its rule needs 50%. It keeps to its rules, but earns nothing on money that waits.",
    "source": "https://github.com/ashueie-ux/d5-paper-trader/tree/main/state/decisions.csv",
    "first": "2026-12-28",
-   "days": 1
+   "days": 2
   },
   {
    "id": "darkhorse:running:current",
    "system": "darkhorse",
    "side": "good",
    "area": "running",
-   "title": "Up to date to 28 Dec 2026",
+   "title": "Up to date to 29 Dec 2026",
    "evidence": "Every portfolio booked the latest session.",
    "source": "https://github.com/ashueie-ux/dark-horse-paper-trader/tree/main/state",
    "first": "2026-12-28",
-   "days": 1
+   "days": 2
   },
   {
    "id": "darkhorse:data:ledger",
@@ -940,29 +1164,18 @@
    "evidence": "Cash plus holdings, worked out again here, matches every portfolio's reported value.",
    "source": "https://github.com/ashueie-ux/dark-horse-paper-trader/tree/main/state",
    "first": "2026-12-28",
-   "days": 1
+   "days": 2
   },
   {
    "id": "sudhir:running:current",
    "system": "sudhir",
    "side": "good",
    "area": "running",
-   "title": "Up to date to 28 Dec 2026",
+   "title": "Up to date to 29 Dec 2026",
    "evidence": "Every portfolio booked the latest session.",
    "source": "https://github.com/ashueie-ux/sudhir-paper-trader/tree/main/state",
    "first": "2026-12-28",
-   "days": 1
-  },
-  {
-   "id": "sudhir:running:job-morning",
-   "system": "sudhir",
-   "side": "bad",
-   "area": "running",
-   "title": "The morning run failed",
-   "evidence": "Its own status page recorded the failure on 28 Dec 2026.",
-   "source": "https://github.com/ashueie-ux/sudhir-paper-trader/tree/main/docs/agents.json",
-   "first": "2026-12-28",
-   "days": 1
+   "days": 2
   },
   {
    "id": "sudhir:data:ledger",
@@ -973,7 +1186,7 @@
    "evidence": "Cash plus holdings, worked out again here, matches every portfolio's reported value.",
    "source": "https://github.com/ashueie-ux/sudhir-paper-trader/tree/main/state",
    "first": "2026-12-28",
-   "days": 1
+   "days": 2
   },
   {
    "id": "sudhir:risk:sector",
@@ -984,29 +1197,18 @@
    "evidence": "Automobile and Auto Components, 8% of the money so far. They are likely to fall together.",
    "source": "https://github.com/ashueie-ux/sudhir-paper-trader/tree/main/state",
    "first": "2026-12-28",
-   "days": 1
+   "days": 2
   },
   {
    "id": "ritu:running:current",
    "system": "ritu",
    "side": "good",
    "area": "running",
-   "title": "Up to date to 28 Dec 2026",
+   "title": "Up to date to 29 Dec 2026",
    "evidence": "Every portfolio booked the latest session.",
    "source": "https://github.com/ashueie-ux/ritu-paper-trader/tree/main/state",
    "first": "2026-12-28",
-   "days": 1
-  },
-  {
-   "id": "ritu:running:job-morning",
-   "system": "ritu",
-   "side": "bad",
-   "area": "running",
-   "title": "The morning run failed",
-   "evidence": "Its own status page recorded the failure on 28 Dec 2026.",
-   "source": "https://github.com/ashueie-ux/ritu-paper-trader/tree/main/docs/agents.json",
-   "first": "2026-12-28",
-   "days": 1
+   "days": 2
   },
   {
    "id": "ritu:data:ledger",
@@ -1017,7 +1219,7 @@
    "evidence": "Cash plus holdings, worked out again here, matches every portfolio's reported value.",
    "source": "https://github.com/ashueie-ux/ritu-paper-trader/tree/main/state",
    "first": "2026-12-28",
-   "days": 1
+   "days": 2
   },
   {
    "id": "ritu:trading:twins",
@@ -1028,18 +1230,18 @@
    "evidence": "So comparing them says nothing yet about which rule is better.",
    "source": "https://github.com/ashueie-ux/ritu-paper-trader/tree/main/state",
    "first": "2026-12-28",
-   "days": 1
+   "days": 2
   },
   {
    "id": "gurjar:running:current",
    "system": "gurjar",
    "side": "good",
    "area": "running",
-   "title": "Up to date to 28 Dec 2026",
+   "title": "Up to date to 29 Dec 2026",
    "evidence": "Every portfolio booked the latest session.",
    "source": "https://github.com/ashueie-ux/gurjar-paper-trader/tree/main/state",
    "first": "2026-12-28",
-   "days": 1
+   "days": 2
   },
   {
    "id": "gurjar:data:ledger",
@@ -1050,7 +1252,7 @@
    "evidence": "Cash plus holdings, worked out again here, matches every portfolio's reported value.",
    "source": "https://github.com/ashueie-ux/gurjar-paper-trader/tree/main/state",
    "first": "2026-12-28",
-   "days": 1
+   "days": 2
   },
   {
    "id": "gurjar:trading:gate",
@@ -1058,20 +1260,20 @@
    "side": "watch",
    "area": "trading",
    "title": "Not buying while the market is weak",
-   "evidence": "41% of its stocks are in an uptrend and its rule needs 50%. It keeps to its rules, but earns nothing on money that waits.",
+   "evidence": "40% of its stocks are in an uptrend and its rule needs 50%. It keeps to its rules, but earns nothing on money that waits.",
    "source": "https://github.com/ashueie-ux/gurjar-paper-trader/tree/main/state/signals.json",
    "first": "2026-12-28",
-   "days": 1
+   "days": 2
   },
   {
-   "id": "sneha:running:current",
+   "id": "sneha:running:behind",
    "system": "sneha",
-   "side": "good",
+   "side": "bad",
    "area": "running",
-   "title": "Up to date to 28 Dec 2026",
-   "evidence": "Every portfolio booked the latest session.",
+   "title": "Behind: last booked 28 Dec 2026",
+   "evidence": "29 Dec 2026 should be booked by now.",
    "source": "https://github.com/ashueie-ux/leaders-paper-trader/tree/main/state",
-   "first": "2026-12-28",
+   "first": "2026-12-29",
    "days": 1
   },
   {
@@ -1083,38 +1285,313 @@
    "evidence": "Cash plus holdings, worked out again here, matches every portfolio's reported value.",
    "source": "https://github.com/ashueie-ux/leaders-paper-trader/tree/main/state",
    "first": "2026-12-28",
-   "days": 1
+   "days": 2
   }
  ],
  "shared": [
   {
-   "symbol": "AEGISLOG",
-   "in": {
-    "darkhorse": {
-     "how": "plans to buy",
-     "value": null
-    },
-    "ritu": {
-     "how": "plans to buy",
-     "value": null
-    }
-   }
-  },
-  {
    "symbol": "LUMAXTECH",
    "in": {
     "darkhorse": {
-     "how": "plans to buy",
-     "value": null
+     "how": "holds",
+     "value": 79651
     },
     "sudhir": {
      "how": "holds",
-     "value": 19033
+     "value": 19226
     }
    }
   }
  ],
  "trades": [
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "SHREEJISPG",
+   "qty": 9.0,
+   "price": 779.45,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "B1"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "TIMETECHNO",
+   "qty": 36.0,
+   "price": 206.0,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "B1"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "SHREEJISPG",
+   "qty": 17.0,
+   "price": 779.45,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "D1"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "LUMAXTECH",
+   "qty": 3.0,
+   "price": 2720.0,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "F1"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "AEGISLOG",
+   "qty": 6.0,
+   "price": 1542.0,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "F1"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "LUMAXTECH",
+   "qty": 8.0,
+   "price": 2720.0,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "F2"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "SHREEJISPG",
+   "qty": 22.0,
+   "price": 779.45,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "H1"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "SHREEJISPG",
+   "qty": 7.0,
+   "price": 779.45,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "H2"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "TIMETECHNO",
+   "qty": 28.0,
+   "price": 206.0,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "H2"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "SHREEJISPG",
+   "qty": 21.0,
+   "price": 779.45,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "J1"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "TIMETECHNO",
+   "qty": 80.0,
+   "price": 206.0,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "J1"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "LUMAXTECH",
+   "qty": 5.0,
+   "price": 2720.0,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "L1"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "POLYMED",
+   "qty": 7.0,
+   "price": 1980.2,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "L1"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "LUMAXTECH",
+   "qty": 2.0,
+   "price": 2720.0,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "L2"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "AEGISLOG",
+   "qty": 3.0,
+   "price": 1542.0,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "L2"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "LUMAXTECH",
+   "qty": 2.0,
+   "price": 2720.0,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "O1"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "POLYMED",
+   "qty": 3.0,
+   "price": 1980.2,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "O1"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "AETHER",
+   "qty": 5.0,
+   "price": 2043.9,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "T1"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "SHREEJISPG",
+   "qty": 31.0,
+   "price": 779.45,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "T2"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "LUMAXTECH",
+   "qty": 9.0,
+   "price": 2720.0,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "U2"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "POLYMED",
+   "qty": 12.0,
+   "price": 1980.2,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "U2"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "SHREEJISPG",
+   "qty": 9.0,
+   "price": 779.45,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "V1"
+  },
+  {
+   "system": "darkhorse",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "SHREEJISPG",
+   "qty": 3.0,
+   "price": 779.45,
+   "reason": "",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": "V2"
+  },
+  {
+   "system": "ritu",
+   "date": "2026-12-29",
+   "side": "BUY",
+   "symbol": "LAURUSLABS",
+   "qty": 8.0,
+   "price": 2841.0,
+   "reason": "retest on 2026-12-28",
+   "pnl": null,
+   "pnl_pct": null,
+   "sub": ""
+  },
   {
    "system": "sudhir",
    "date": "2026-12-28",
@@ -1176,10 +1653,10 @@
    "sub": ""
   }
  ],
- "built": "2026-12-29T07:01",
+ "built": "2026-12-29T21:44",
  "note": {
-  "date": "2026-12-28",
-  "text": "The morning price checks of Sudhir X and Ritu Tank failed on 28 December. Both booked their trades that evening as normal, and both have since added a fallback to NSE prices."
+  "date": "2026-12-29",
+  "text": "Sneha SSR had not saved its 29 December evening run when this page was built at 9:43 PM IST; the records do not show why. It holds no stocks and had no trades planned for that day, so no trades were affected. It has a second try at 10:53 PM and catches up on missed sessions by itself."
  },
  "proposals": [
   {
