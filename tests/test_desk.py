@@ -127,6 +127,28 @@ class Desk(unittest.TestCase):
         r = {"book": "B", "date": "2027-01-01", "side": "SELL", "symbol": "A", "qty": "2", "price": "10", "reason": "", "entry_date": "", "pnl": "", "pnl_pct": "", "closed": "0"}
         self.assertFalse(C.trades([r], "book", "B", .002, closed=lambda r: r["closed"] == "1")[0]["closed"])
 
+    def test_sneha_half_sale_stays_open_until_the_rest_is_sold(self):
+        with tempfile.TemporaryDirectory() as t:
+            d = Path(t)
+            for k in ("config", "state", "docs"):
+                (d / k).mkdir()
+            hold = {"qty": 5, "paid": 1002.0, "got": 520.0, "entry": 100.0, "entry_date": "2027-01-01", "last": 110.0, "missing": 0}
+            put = lambda f, x: (d / f).write_text(x if isinstance(x, str) else json.dumps(x))
+            put("config/books.json", {"default": "main", "books": [{"id": "main", "label": "Leaders v2", "why": ""}]})
+            put("config/sectors.csv", "symbol,sector,source\nAAA,Healthcare,x\n")
+            put("state/ledger.json", {"last": "2027-02-01", "books": {"main": {"start_after": "2026-12-28", "capital": 1000000.0, "cash": 999450.0, "equity": 1000000.0, "positions": {"AAA": hold},
+                                      "orders": {"decided": "2027-02-01", "exposure": 0.5, "sell": {"AAA": "weak"}, "buy": []}}}})
+            head = "date,book,side,symbol,qty,price,value,fee,reason,signal,entry_date,entry,pnl,pnl_pct,late\n"
+            put("state/trades.csv", head + "2027-01-01,main,BUY,AAA,10,100,1000,2,x,x,2027-01-01,100,,,0\n2027-01-11,main,SELL,AAA,5,104,520,2,Market brake,x,2027-01-01,100,,,0\n"
+                                           "2027-01-11,main,SELL,BBB,5,104,520,2,weak,x,2027-01-01,100,18.0,0.036,0\n")
+            put("state/equity.csv", "date,book,equity\n2027-02-01,main,1000000.0\n")
+            put("state/plan.json", {"for": "2027-02-02", "books": {"main": {"sell": [], "buy": [{"symbol": "CCC", "qty": 3}]}}})
+            books, buys, day, *_ = C.sneha(d, {"cost": .0025})
+        b = books[0]
+        self.assertEqual([x["closed"] for x in b["trades"]], [False, False, True])
+        self.assertAlmostEqual(F.ledger_gap(b), 0)
+        self.assertEqual((b["positions"][0]["sector"], b["positions"][0]["selling"], buys[0]["symbol"], day), ("Healthcare", True, "CCC", "2027-02-02"))
+
 
 if __name__ == "__main__":
     unittest.main()

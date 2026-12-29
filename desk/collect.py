@@ -152,7 +152,24 @@ def gurjar(d, c):
     return out, plan.get("books", {}).get(cfg["default"], {}).get("buy", []), plan.get("for"), js(d, "docs/agents.json", {}).get("agents", {}), a.get("alerts", []) + a.get("warnings", []), held_back
 
 
-ADAPTERS = {"d5": d5, "darkhorse": darkhorse, "sudhir": sudhir, "ritu": ritu, "gurjar": gurjar}
+def sneha(d, c):
+    """One sale can be split by the market brake. Only the sale that empties the holding carries a result, so only that one closes a trade."""
+    cfg, led, out = js(d, "config/books.json"), js(d, "state/ledger.json"), []
+    tr, eq, sk = rows(d, "state/trades.csv"), rows(d, "state/equity.csv"), rows(d, "state/skips.csv")
+    sector = {r["symbol"]: r["sector"] for r in rows(d, "config/sectors.csv")}
+    for b in cfg["books"]:
+        s = led["books"].get(b["id"])
+        if not s:
+            continue
+        leaving = (s["orders"] or {}).get("sell", {})
+        ps = [pos(k, x, sector=sector.get(k), selling=k in leaving) for k, x in s["positions"].items()]
+        out.append(book(b, b["id"] == cfg["default"], s["start_after"], s["capital"], {**s, "last_date": led["last"]}, c["cost"], curve(eq, "book", b["id"]),
+                        trades(tr, "book", b["id"], c["cost"], closed=lambda r: r["side"] == "SELL" and r["pnl"] != ""), ps, [r for r in sk if r["book"] == b["id"]], s["cash"]))
+    plan, a = js(d, "state/plan.json", {}), js(d, "state/alerts.json", {})
+    return out, plan.get("books", {}).get(cfg["default"], {}).get("buy", []), plan.get("for"), js(d, "docs/agents.json", {}).get("agents", {}), a.get("alerts", []) + a.get("warnings", []), None
+
+
+ADAPTERS = {"d5": d5, "darkhorse": darkhorse, "sudhir": sudhir, "ritu": ritu, "gurjar": gurjar, "sneha": sneha}
 
 
 def read(c, base=CACHE):

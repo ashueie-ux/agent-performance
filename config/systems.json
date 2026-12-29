@@ -103,6 +103,23 @@
     "file": "research/backtest-audit.md",
     "caveat": "Fitted after about 50,000 settings were tried. The best 5 of 135 trades made 72% of the profit"
    }
+  },
+  {
+   "id": "sneha",
+   "name": "Sneha SSR",
+   "repo": "ashueie-ux/leaders-paper-trader",
+   "adapter": "sneha",
+   "cost": 0.0025,
+   "start": "2026-12-28",
+   "style": "Holds 30 steady climbers near their highs",
+   "runs_after": "20:17",
+   "backtest": {
+    "years": "2013 to 2026",
+    "yearly": 0.271,
+    "fall": 0.292,
+    "file": "research/strategy.md",
+    "caveat": "Failed 3 of its own 7 luck checks. Trailed the Nifty 500 in 6 of 14 years"
+   }
   }
  ]
 }

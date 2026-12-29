@@ -1,15 +1,15 @@
 # Agent performance
 
-One page that compares five paper-trading systems on NSE stocks: how they perform, what they do right and wrong, and what could be better. **No real orders are placed.**
+One page that compares six paper-trading systems on NSE stocks: how they perform, what they do right and wrong, and what could be better. **No real orders are placed.**
 
 **[Open the dashboard](https://ashueie-ux.github.io/agent-performance/)**
 
 | When (IST) | Job |
 |---|---|
-| Weekdays 20:47 | [Evening run](agents/daily.md): reads all the systems, checks the sums, updates the page. Emails only when something new breaks |
+| Weekdays 21:43 | [Evening run](agents/daily.md): reads all the systems, checks the sums, updates the page. Emails only when something new breaks |
 | Saturday 12:23 | [Weekly review](agents/weekly.md): explains the week, may suggest one change, sends the summary |
 
-It reads [Chartwallah](https://github.com/ashueie-ux/d5-paper-trader), [Dark Horse](https://github.com/ashueie-ux/dark-horse-paper-trader), [Sudhir X](https://github.com/ashueie-ux/sudhir-paper-trader), [Ritu Tank](https://github.com/ashueie-ux/ritu-paper-trader) and [Gurjar](https://github.com/ashueie-ux/gurjar-paper-trader), and never writes to them.
+It reads [Chartwallah](https://github.com/ashueie-ux/d5-paper-trader), [Dark Horse](https://github.com/ashueie-ux/dark-horse-paper-trader), [Sudhir X](https://github.com/ashueie-ux/sudhir-paper-trader), [Ritu Tank](https://github.com/ashueie-ux/ritu-paper-trader), [Gurjar](https://github.com/ashueie-ux/gurjar-paper-trader) and [Sneha SSR](https://github.com/ashueie-ux/leaders-paper-trader), and never writes to them.
 
 ## How agents are judged
 

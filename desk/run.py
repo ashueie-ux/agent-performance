@@ -34,8 +34,8 @@ def now():
 
 
 def due(at, holidays):
-    """The latest session every system should have booked. Today counts from 8 PM, after all evening runs."""
-    d = at.date() - timedelta(at.hour < 20)
+    """The latest session every system should have booked. Today counts from 9 PM, after all evening runs."""
+    d = at.date() - timedelta(at.hour < 21)
     while d.weekday() > 4 or str(d) in holidays:
         d -= timedelta(1)
     return str(d)
