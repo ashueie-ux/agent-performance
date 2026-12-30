@@ -1,33 +1,33 @@
 {
  "chartwallah:running:current": {
   "first": "2026-12-28",
-  "last": "2026-12-29",
-  "days": 2
+  "last": "2026-12-30",
+  "days": 3
  },
  "chartwallah:data:ledger": {
   "first": "2026-12-28",
-  "last": "2026-12-29",
-  "days": 2
+  "last": "2026-12-30",
+  "days": 3
  },
  "chartwallah:trading:gate": {
   "first": "2026-12-28",
-  "last": "2026-12-29",
-  "days": 2
+  "last": "2026-12-30",
+  "days": 3
  },
  "darkhorse:running:current": {
   "first": "2026-12-28",
-  "last": "2026-12-29",
-  "days": 2
+  "last": "2026-12-30",
+  "days": 3
  },
  "darkhorse:data:ledger": {
   "first": "2026-12-28",
-  "last": "2026-12-29",
-  "days": 2
+  "last": "2026-12-30",
+  "days": 3
  },
  "sudhir:running:current": {
   "first": "2026-12-28",
-  "last": "2026-12-29",
-  "days": 2
+  "last": "2026-12-30",
+  "days": 3
  },
  "sudhir:running:job-morning": {
   "first": "2026-12-28",
@@ -36,18 +36,18 @@
  },
  "sudhir:data:ledger": {
   "first": "2026-12-28",
-  "last": "2026-12-29",
-  "days": 2
+  "last": "2026-12-30",
+  "days": 3
  },
  "sudhir:risk:sector": {
   "first": "2026-12-28",
-  "last": "2026-12-29",
-  "days": 2
+  "last": "2026-12-30",
+  "days": 3
  },
  "ritu:running:current": {
   "first": "2026-12-28",
-  "last": "2026-12-29",
-  "days": 2
+  "last": "2026-12-30",
+  "days": 3
  },
  "ritu:running:job-morning": {
   "first": "2026-12-28",
@@ -56,28 +56,28 @@
  },
  "ritu:data:ledger": {
   "first": "2026-12-28",
-  "last": "2026-12-29",
-  "days": 2
+  "last": "2026-12-30",
+  "days": 3
  },
  "ritu:trading:twins": {
   "first": "2026-12-28",
-  "last": "2026-12-29",
-  "days": 2
+  "last": "2026-12-30",
+  "days": 3
  },
  "gurjar:running:current": {
   "first": "2026-12-28",
-  "last": "2026-12-29",
-  "days": 2
+  "last": "2026-12-30",
+  "days": 3
  },
  "gurjar:data:ledger": {
   "first": "2026-12-28",
-  "last": "2026-12-29",
-  "days": 2
+  "last": "2026-12-30",
+  "days": 3
  },
  "gurjar:trading:gate": {
   "first": "2026-12-28",
-  "last": "2026-12-29",
-  "days": 2
+  "last": "2026-12-30",
+  "days": 3
  },
  "sneha:running:current": {
   "first": "2026-12-28",
@@ -86,12 +86,17 @@
  },
  "sneha:data:ledger": {
   "first": "2026-12-28",
-  "last": "2026-12-29",
-  "days": 2
+  "last": "2026-12-30",
+  "days": 3
  },
  "sneha:running:behind": {
   "first": "2026-12-29",
-  "last": "2026-12-29",
+  "last": "2026-12-30",
+  "days": 2
+ },
+ "chartwallah:running:alert-DIVISLAB: connector says 12655.97, NSE's": {
+  "first": "2026-12-30",
+  "last": "2026-12-30",
   "days": 1
  }
 }
