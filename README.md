@@ -6,7 +6,7 @@ One page that compares six paper-trading systems on NSE stocks: how they perform
 
 | When (IST) | Job |
 |---|---|
-| Weekdays 21:43 | [Evening run](agents/daily.md): reads all the systems, checks the sums, updates the page. Emails only when something new breaks |
+| Tuesday to Saturday 07:08 | [Morning run](agents/daily.md): reads all the systems after the previous session, checks the sums, updates the page. Emails only when something new breaks |
 | Saturday 12:23 | [Weekly review](agents/weekly.md): explains the week, may suggest one change, sends the summary |
 
 It reads [Chartwallah](https://github.com/ashueie-ux/d5-paper-trader), [Dark Horse](https://github.com/ashueie-ux/dark-horse-paper-trader), [Sudhir X](https://github.com/ashueie-ux/sudhir-paper-trader), [Ritu Tank](https://github.com/ashueie-ux/ritu-paper-trader), [Gurjar](https://github.com/ashueie-ux/gurjar-paper-trader) and [Sneha SSR](https://github.com/ashueie-ux/leaders-paper-trader), and never writes to them.

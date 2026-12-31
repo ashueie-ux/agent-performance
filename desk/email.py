@@ -1,4 +1,4 @@
-"""The two emails: a Saturday summary, and a same-evening warning when a run or the numbers fail."""
+"""The two emails: a Saturday summary, and a next-morning warning when a run or the numbers fail."""
 from html import escape
 
 from .findings import nice, pct
@@ -11,7 +11,7 @@ def write(d, kind):
     line = lambda f: f"<li><b>{escape(names[f['system']])}:</b> {escape(f['title'])}. {escape(f['evidence'])}</li>"
     broken = [f for f in d["findings"] if f["side"] == "bad" and f["area"] in ("running", "data")]
     if kind == "fault":
-        fresh = [f for f in broken if f["days"] == 1]  # once per fault, not every evening
+        fresh = [f for f in broken if f["days"] == 1]  # once per fault, not every run
         if not fresh:
             return None
         body = f"<p>Something needs a look after the {nice(d['as_of'])} session.</p><ul>{''.join(map(line, fresh))}</ul>"

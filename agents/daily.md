@@ -1,4 +1,4 @@
-# Evening run (weekdays)
+# Morning run (Tuesday to Saturday, for the session before)
 
 1. `python3 -m desk.run daily`
 2. If it prints a `FAULT` with `session 1 in a row`, read that system's latest commits and records under `cache/` and find out what it means: were any trades or prices affected, and has it been fixed? Then write one or two plain sentences for the page:
