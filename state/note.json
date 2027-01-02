@@ -1,4 +1,4 @@
 {
  "date": "2027-01-02",
- "text": "Sneha SSR has not booked 1 January: both of its runs that night stopped with \"File is not a zip file\" while downloading NSE's price files, and its records do not show which file was bad or that it is fixed. Its first 30 planned buys were due that day and are not booked yet; no booked trades or prices were changed, and it is built to catch up on missed sessions at its next successful run, due Monday 4 January."
+ "text": "Four or five sessions in, no agent can be judged yet: Sudhir X is up 0.22%, Ritu Tank is up 0.04%, Dark Horse is down 1.17%, and the other three have not bought anything in their main portfolios. All seven of Dark Horse's closed trades are one stock, SHREEJISPG, which several of its rules bought on 29 December and sold 17% lower on 1 January, so they count as one bad pick and not seven. Sneha SSR still has to book 1 January; its own review this morning changed the download step to retry bad files and raise an alert, and Monday evening's run is the first real test. No new suggestion this week."
 }

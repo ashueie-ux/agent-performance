@@ -117,7 +117,7 @@
    "name": "Dark Horse",
    "style": "36 momentum rules side by side",
    "repo": "ashueie-ux/dark-horse-paper-trader",
-   "commit": "289e271",
+   "commit": "b2fb2f3",
    "gate": {
     "sessions": 63,
     "closed_trades": 30
@@ -473,7 +473,7 @@
    "name": "Sudhir X",
    "style": "Strong stocks in strong sectors",
    "repo": "ashueie-ux/sudhir-paper-trader",
-   "commit": "388bbeb",
+   "commit": "f2943dc",
    "gate": {
     "sessions": 63,
     "closed_trades": 30
@@ -889,7 +889,7 @@
    "name": "Ritu Tank",
    "style": "Weekly breakouts, bought on a quiet retest",
    "repo": "ashueie-ux/ritu-paper-trader",
-   "commit": "46dc6f5",
+   "commit": "3797f7f",
    "gate": {
     "sessions": 63,
     "closed_trades": 30
@@ -1184,7 +1184,7 @@
    "name": "Gurjar",
    "style": "Buys tight ranges that break out on volume",
    "repo": "ashueie-ux/gurjar-paper-trader",
-   "commit": "9846f4f",
+   "commit": "987789c",
    "gate": {
     "sessions": 126,
     "closed_trades": 30
@@ -1369,7 +1369,7 @@
    "name": "Sneha SSR",
    "style": "Holds 30 steady climbers near their highs",
    "repo": "ashueie-ux/leaders-paper-trader",
-   "commit": "f674863",
+   "commit": "4595a28",
    "gate": {
     "sessions": 63,
     "closed_trades": 30
@@ -1613,17 +1613,6 @@
    "title": "Behind: last booked 31 Dec 2026",
    "evidence": "1 Jan 2027 should be booked by now.",
    "source": "https://github.com/ashueie-ux/leaders-paper-trader/tree/main/state",
-   "first": "2027-01-01",
-   "days": 1
-  },
-  {
-   "id": "sneha:running:job-data",
-   "system": "sneha",
-   "side": "bad",
-   "area": "running",
-   "title": "The data run failed",
-   "evidence": "Its own status page recorded the failure on 1 Jan 2027.",
-   "source": "https://github.com/ashueie-ux/leaders-paper-trader/tree/main/docs/agents.json",
    "first": "2027-01-01",
    "days": 1
   },
@@ -2352,10 +2341,10 @@
    "sub": ""
   }
  ],
- "built": "2027-01-02T07:08",
+ "built": "2027-01-02T12:23",
  "note": {
   "date": "2027-01-02",
-  "text": "Sneha SSR has not booked 1 January: both of its runs that night stopped with \"File is not a zip file\" while downloading NSE's price files, and its records do not show which file was bad or that it is fixed. Its first 30 planned buys were due that day and are not booked yet; no booked trades or prices were changed, and it is built to catch up on missed sessions at its next successful run, due Monday 4 January."
+  "text": "Four or five sessions in, no agent can be judged yet: Sudhir X is up 0.22%, Ritu Tank is up 0.04%, Dark Horse is down 1.17%, and the other three have not bought anything in their main portfolios. All seven of Dark Horse's closed trades are one stock, SHREEJISPG, which several of its rules bought on 29 December and sold 17% lower on 1 January, so they count as one bad pick and not seven. Sneha SSR still has to book 1 January; its own review this morning changed the download step to retry bad files and raise an alert, and Monday evening's run is the first real test. No new suggestion this week."
  },
  "proposals": [
   {
