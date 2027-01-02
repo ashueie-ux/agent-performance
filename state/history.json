@@ -1,33 +1,33 @@
 {
  "chartwallah:running:current": {
   "first": "2026-12-28",
-  "last": "2026-12-31",
-  "days": 4
+  "last": "2027-01-01",
+  "days": 5
  },
  "chartwallah:data:ledger": {
   "first": "2026-12-28",
-  "last": "2026-12-31",
-  "days": 4
+  "last": "2027-01-01",
+  "days": 5
  },
  "chartwallah:trading:gate": {
   "first": "2026-12-28",
-  "last": "2026-12-31",
-  "days": 4
+  "last": "2027-01-01",
+  "days": 5
  },
  "darkhorse:running:current": {
   "first": "2026-12-28",
-  "last": "2026-12-31",
-  "days": 4
+  "last": "2027-01-01",
+  "days": 5
  },
  "darkhorse:data:ledger": {
   "first": "2026-12-28",
-  "last": "2026-12-31",
-  "days": 4
+  "last": "2027-01-01",
+  "days": 5
  },
  "sudhir:running:current": {
   "first": "2026-12-28",
-  "last": "2026-12-31",
-  "days": 4
+  "last": "2027-01-01",
+  "days": 5
  },
  "sudhir:running:job-morning": {
   "first": "2026-12-28",
@@ -36,18 +36,18 @@
  },
  "sudhir:data:ledger": {
   "first": "2026-12-28",
-  "last": "2026-12-31",
-  "days": 4
+  "last": "2027-01-01",
+  "days": 5
  },
  "sudhir:risk:sector": {
   "first": "2026-12-28",
-  "last": "2026-12-31",
-  "days": 4
+  "last": "2027-01-01",
+  "days": 5
  },
  "ritu:running:current": {
   "first": "2026-12-28",
-  "last": "2026-12-31",
-  "days": 4
+  "last": "2027-01-01",
+  "days": 5
  },
  "ritu:running:job-morning": {
   "first": "2026-12-28",
@@ -56,28 +56,28 @@
  },
  "ritu:data:ledger": {
   "first": "2026-12-28",
-  "last": "2026-12-31",
-  "days": 4
+  "last": "2027-01-01",
+  "days": 5
  },
  "ritu:trading:twins": {
   "first": "2026-12-28",
-  "last": "2026-12-31",
-  "days": 4
+  "last": "2027-01-01",
+  "days": 5
  },
  "gurjar:running:current": {
   "first": "2026-12-28",
-  "last": "2026-12-31",
-  "days": 4
+  "last": "2027-01-01",
+  "days": 5
  },
  "gurjar:data:ledger": {
   "first": "2026-12-28",
-  "last": "2026-12-31",
-  "days": 4
+  "last": "2027-01-01",
+  "days": 5
  },
  "gurjar:trading:gate": {
   "first": "2026-12-28",
-  "last": "2026-12-31",
-  "days": 4
+  "last": "2027-01-01",
+  "days": 5
  },
  "sneha:running:current": {
   "first": "2026-12-31",
@@ -86,13 +86,13 @@
  },
  "sneha:data:ledger": {
   "first": "2026-12-28",
-  "last": "2026-12-31",
-  "days": 4
+  "last": "2027-01-01",
+  "days": 5
  },
  "sneha:running:behind": {
-  "first": "2026-12-29",
-  "last": "2026-12-30",
-  "days": 2
+  "first": "2027-01-01",
+  "last": "2027-01-01",
+  "days": 1
  },
  "chartwallah:running:alert-DIVISLAB: connector says 12655.97, NSE's": {
   "first": "2026-12-30",
@@ -101,7 +101,12 @@
  },
  "gurjar:running:alert-His rules: Automobile and Auto Component": {
   "first": "2026-12-31",
-  "last": "2026-12-31",
+  "last": "2027-01-01",
+  "days": 2
+ },
+ "sneha:running:job-data": {
+  "first": "2027-01-01",
+  "last": "2027-01-01",
   "days": 1
  }
 }
